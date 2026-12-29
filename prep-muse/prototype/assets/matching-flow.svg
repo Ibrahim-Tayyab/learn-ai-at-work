@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620" role="img" aria-labelledby="title desc">
+  <title id="title">Conservative receivables matching flow (synthetic prototype)</title>
+  <desc id="desc">Invoices and payments are validated, then each payment is matched only on an exact reference, amount and customer, or from an explicit human confirmation. Everything else goes to a person. A control check reconciles matched plus needs-a-person to the payments total before a draft report is produced for a person to sign.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#475569"/>
+    </marker>
+    <style>
+      .box { fill:#f8fafc; stroke:#334155; stroke-width:1.6; rx:10; }
+      .decision { fill:#fff7ed; stroke:#9a3412; stroke-width:1.6; }
+      .good { fill:#ecfdf5; stroke:#065f46; stroke-width:1.6; }
+      .hold { fill:#fef2f2; stroke:#991b1b; stroke-width:1.6; }
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill:#0f172a; }
+      .t { font-size:17px; font-weight:650; }
+      .s { font-size:13.5px; fill:#475569; }
+      .lbl { font-size:13px; font-weight:600; fill:#334155; }
+      .line { stroke:#475569; stroke-width:1.8; fill:none; marker-end:url(#arrow); }
+    </style>
+  </defs>
+  <rect width="980" height="620" fill="#ffffff"/>
+  <text x="490" y="38" text-anchor="middle" class="t" font-size="21">Receivables matching — conservative by design</text>
+  <text x="490" y="62" text-anchor="middle" class="s">Synthetic Northbeam rehearsal · Muse-assisted prep · not graded evidence · draft only, a person signs</text>
+
+  <rect class="box" x="90" y="92" width="340" height="64" rx="10"/>
+  <text x="260" y="119" text-anchor="middle" class="t">Invoices + payments (CSV)</text>
+  <text x="260" y="141" text-anchor="middle" class="s">unique ids · positive 2dp money · ISO dates</text>
+
+  <rect class="box" x="550" y="92" width="340" height="64" rx="10"/>
+  <text x="720" y="119" text-anchor="middle" class="t">Human confirmations (optional)</text>
+  <text x="720" y="141" text-anchor="middle" class="s">payment + invoice + confirmed_by — never inferred</text>
+
+  <path class="line" d="M260 156 L260 196 L430 196"/>
+  <path class="line" d="M720 156 L720 196 L550 196"/>
+
+  <polygon class="decision" points="490,176 700,248 490,320 280,248"/>
+  <text x="490" y="232" text-anchor="middle" class="t">Exact reference + amount</text>
+  <text x="490" y="254" text-anchor="middle" class="t">+ customer, still open?</text>
+  <text x="490" y="278" text-anchor="middle" class="s">or a valid human confirmation</text>
+
+  <text x="238" y="238" class="lbl">any no</text>
+  <path class="line" d="M280 248 L150 248 L150 356"/>
+  <text x="712" y="238" class="lbl">yes, all</text>
+  <path class="line" d="M700 248 L830 248 L830 356"/>
+
+  <rect class="hold" x="40" y="356" width="320" height="84" rx="10"/>
+  <text x="200" y="388" text-anchor="middle" class="t">Needs a person</text>
+  <text x="200" y="411" text-anchor="middle" class="s">duplicate · no reference · mismatch</text>
+  <text x="200" y="430" text-anchor="middle" class="s">overpayment · unknown invoice</text>
+
+  <rect class="good" x="620" y="356" width="320" height="84" rx="10"/>
+  <text x="780" y="388" text-anchor="middle" class="t">Matched</text>
+  <text x="780" y="411" text-anchor="middle" class="s">settle, or confirmed part-payment</text>
+  <text x="780" y="430" text-anchor="middle" class="s">balance updated, decision recorded</text>
+
+  <path class="line" d="M200 440 L200 486 L360 486"/>
+  <path class="line" d="M780 440 L780 486 L620 486"/>
+
+  <rect class="box" x="290" y="462" width="400" height="64" rx="10"/>
+  <text x="490" y="489" text-anchor="middle" class="t">Control check</text>
+  <text x="490" y="511" text-anchor="middle" class="s">matched + needs-a-person = payments total</text>
+
+  <path class="line" d="M490 526 L490 556"/>
+  <rect class="box" x="290" y="556" width="400" height="48" rx="10"/>
+  <text x="490" y="586" text-anchor="middle" class="t">Draft report — person reviews &amp; signs</text>
+</svg>

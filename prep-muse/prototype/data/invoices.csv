@@ -1,0 +1,5 @@
+invoice_id,customer_id,customer_name,amount,due_date
+INV-4900,C099,Example Deli,1200.00,2026-01-10
+INV-4901,C099,Example Deli,800.00,2026-01-12
+INV-4902,C099,Example Deli,450.00,2026-01-22
+INV-4903,C099,Example Deli,600.00,2026-02-10

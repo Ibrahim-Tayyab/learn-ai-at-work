@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-02-01",
+  "payments_total": "3100.00",
+  "matched_total": "2000.00",
+  "needs_person_total": "1100.00",
+  "reconciles": true,
+  "open_balance": "1050.00",
+  "open_invoices": [
+    {
+      "invoice_id": "INV-4902",
+      "customer_id": "C099",
+      "balance": "450.00",
+      "due_date": "2026-01-22",
+      "days_overdue": 10,
+      "bucket": "1-30 days overdue"
+    },
+    {
+      "invoice_id": "INV-4903",
+      "customer_id": "C099",
+      "balance": "600.00",
+      "due_date": "2026-02-10",
+      "days_overdue": -9,
+      "bucket": "not yet due"
+    }
+  ],
+  "decisions": [
+    {
+      "payment_id": "PAY-9900",
+      "verdict": "matched",
+      "invoice_id": "INV-4900",
+      "amount": "1200.00",
+      "reason": "exact reference, amount and customer"
+    },
+    {
+      "payment_id": "PAY-9901",
+      "verdict": "needs_person",
+      "invoice_id": "",
+      "amount": "300.00",
+      "reason": "no reference given \u2014 a person must identify it"
+    },
+    {
+      "payment_id": "PAY-9902",
+      "verdict": "matched",
+      "invoice_id": "INV-4901",
+      "amount": "800.00",
+      "reason": "exact reference, amount and customer"
+    },
+    {
+      "payment_id": "PAY-9903",
+      "verdict": "needs_person",
+      "invoice_id": "INV-4901",
+      "amount": "800.00",
+      "reason": "invoice already settled \u2014 possible duplicate, person decides refund vs credit"
+    }
+  ]
+}
