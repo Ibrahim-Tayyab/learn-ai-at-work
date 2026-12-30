@@ -7,7 +7,7 @@
 
 ## 1. Rehearse here first (15 minutes, slow-laptop friendly)
 
-One window open, other apps closed. From `prep-muse/prototype/`:
+One window open, other apps closed. From `docs/prep/prototype/`:
 
 ```text
 python3 -m unittest discover -s tests -v
@@ -27,7 +27,7 @@ credit, and why not the worker?
 ## 2. Then close this folder and do the real step
 
 1. Read the official step README ("What you will make" + checklist) — it wins
-   over anything in `prep-muse/`.
+   over anything in `docs/prep/`.
 2. Run the job in your Claude project/chat on the Copperleaf files, using the
    official prompt. Do not paste Northbeam numbers anywhere.
 3. Check before keeping: re-do totals, trace figures to source rows, trace

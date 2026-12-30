@@ -4,7 +4,7 @@
 > local prototype test run on 30 December 2026. It is not Carlo's Claude
 > run and not graded evidence.
 
-- Command: `python3 -m unittest discover -s tests -v` (from `prep-muse/prototype/`)
+- Command: `python3 -m unittest discover -s tests -v` (from `docs/prep/prototype/`)
 - Environment: Python 3.12.3, standard library only, no installs
 - Result: **16 tests, OK** (exit 0)
 

@@ -4,7 +4,7 @@
 Carlo fork `Ibrahim-Tayyab/learn-ai-at-work` is a true fork of
 `panaversity/learn-ai-at-work`, main branch. Official top-level structure
 intact: README, AGENTS, SUBMITTING, assets, copperleaf, docs, practice,
-skills, step-00 to step-27. Only addition is `prep-muse/` (134 files at
+skills, step-00 to step-27. Only addition is `docs/prep/` (134 files at
 audit). No official file cleaned, replaced, or deleted.
 
 ## Top performer pattern (structure only, no content copied)
@@ -21,7 +21,7 @@ B1 grade; their totals come from MCP/Founders/Ambient/exam.
 2. Graded work goes inside each step folder: `NOTES.md` + `work/` files.
 3. Commit per step, tag milestones `milestone-1-done` to `milestone-6-done`
    (official SUBMITTING), defence links at steps 9/16/20/23/24.
-4. `prep-muse/` is prep only, never submitted as graded evidence.
+4. `docs/prep/` is prep only, never submitted as graded evidence.
 5. Current upstream step order wins over Quratulain older renumbering.
 
 ## Order after B1

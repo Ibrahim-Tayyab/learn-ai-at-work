@@ -1,7 +1,7 @@
 # Prototype verification — synthetic Northbeam (30 Dec 2026)
 
 > PREP ONLY, invented data, not Carlo's Claude run, not Copperleaf, not evidence.
-> Location: `prep-muse/prototype/` (pushed earlier, tag prep-b1-prototype-tested).
+> Location: `docs/prep/prototype/` (pushed earlier, tag prep-b1-prototype-tested).
 
 - Recorded run in `prototype/docs/TEST-RESULTS.md`: Python 3.12.3 stdlib only,
   `python3 -m unittest discover -s tests -v` → **16 tests OK**.

@@ -1,4 +1,4 @@
-# prep-muse — Muse-assisted prep for Bootcamp 1 (AI at Work)
+# docs/prep — Muse-assisted prep for Bootcamp 1 (AI at Work)
 
 ![Bootcamp 1 overview](assets/b1-overview.png)
 
@@ -50,7 +50,7 @@
    fail for the milestone (SUBMITTING.md §9).
 6. **Bootcamp files are not edited:** `README.md`, `AGENTS.md`,
    `SUBMITTING.md`, step `README.md`s and `copperleaf/` stay untouched, so
-   syncing the fork never conflicts. This `prep-muse/` folder is the only
+   syncing the fork never conflicts. This `docs/prep/` folder is the only
    addition, and it is not part of any milestone submission.
 7. **Tags:** `prep-b1-core-ready` marks this prep package only — never
    submit it. Real tags are `milestone-1-done` … `milestone-6-done`,

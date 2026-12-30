@@ -1,6 +1,6 @@
-# Gaps found 30 Dec and fixed in prep-muse only
+# Gaps found 30 Dec and fixed in docs/prep only
 
-> PREP ONLY. Nothing outside `prep-muse/` was changed; no bootcamp file edited.
+> PREP ONLY. Nothing outside `docs/prep/` was changed; no bootcamp file edited.
 
 1. **Routes missing** — prep named free/professional but not Core/Full/Semester/
    Fast-track hours, eligibility, NOTES recording. Fixed: CROSS-CUTTING-AUDIT.
