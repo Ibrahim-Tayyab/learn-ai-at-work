@@ -1,5 +1,13 @@
 # prep-muse — Muse-assisted prep for Bootcamp 1 (AI at Work)
 
+![Bootcamp 1 overview](assets/b1-overview.png)
+
+![Six milestones](assets/b1-milestones.png)
+
+![Receivables prototype](assets/b1-prototype.png)
+
+![Repository structure](assets/b1-structure.png)
+
 > **PREP ONLY — NOT GRADED EVIDENCE.** This folder was prepared with Muse's
 > help on 30 December 2026 so Carlo (Mohammed Ibrahim Memon, GitHub
 > Ibrahim-Tayyab) can start each step without planning from scratch. Nothing
