@@ -7,7 +7,7 @@ Repo: `Ibrahim-Tayyab/learn-ai-at-work`, main verified at `dec3e0b` (tag `prep-b
 **Total: 367 occurrences in 88 files = 278 real fill-in prompts + 89 banner/index mentions of the pattern itself.**
 Link check at `dec3e0b`: 56 relative links in `docs/prep/`, **0 broken** (the earlier 51 broken stay fixed). Banner check: 123 of 124 prep Markdown files already carry a DRAFT/PREP/PLACEHOLDER marker near the top; the one exception, `STRUCTURE-AUDIT-DEC30.md`, gets a one-line prep banner in the same commit as this file. Labels kept everywhere.
 
-Known facts used for defaults (nothing else): Mohammed Ibrahim Memon, GIAIC student, runs H&H Emporium (furniture, Karachi); bootcamp job is the Copperleaf receivables work; synthetic Northbeam Pantry Co. prototype matcher passes 16/16 tests (payments 3,100 = matched 2,000 + needs-a-person 1,100; duplicates/reference-less/mismatched payments held for a person, never auto-applied); PCAO-F exam 3 Jan 2027. Anything beyond this is marked **NEEDS CARLO**.
+Known facts used for defaults (nothing else): Mohammed Ibrahim Memon, GIAIC student, runs Stockroom (furniture, Karachi); bootcamp job is the Copperleaf receivables work; synthetic Northbeam Pantry Co. prototype matcher passes 16/16 tests (payments 3,100 = matched 2,000 + needs-a-person 1,100; duplicates/reference-less/mismatched payments held for a person, never auto-applied); PCAO-F exam 3 Jan 2027. Anything beyond this is marked **NEEDS CARLO**.
 
 ## 1. Reflections in own words — steps 00–23 · 120 prompts
 
@@ -48,7 +48,7 @@ Examples verbatim:
 - `[CARLO: give your real example.]`
 - `[CARLO: state your real brief in one sentence.]`
 
-**DRAFT FOR REVIEW default:** Brief in one sentence: "Make the Copperleaf receivables run repeatable and checkable, with drafts only and a person signing." Real-example slot starts from the prototype pattern — a duplicate or reference-less payment held for a person instead of auto-applied — and is then replaced with the actual example from his real step run. His own example and fix per defence: **NEEDS CARLO**. H&H Emporium experience may be used only as a spoken analogy, never as bootcamp data (public fork, no real business/customer data).
+**DRAFT FOR REVIEW default:** Brief in one sentence: "Make the Copperleaf receivables run repeatable and checkable, with drafts only and a person signing." Real-example slot starts from the prototype pattern — a duplicate or reference-less payment held for a person instead of auto-applied — and is then replaced with the actual example from his real step run. His own example and fix per defence: **NEEDS CARLO**. Stockroom experience may be used only as a spoken analogy, never as bootcamp data (public fork, no real business/customer data).
 
 - [ ] Yes approve / [ ] Edit: ___
 

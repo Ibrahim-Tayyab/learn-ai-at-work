@@ -3,7 +3,7 @@
 > **PREP ONLY — Muse-assisted, invented data.** Northbeam Pantry Co. and
 > Example Deli were made up for rehearsal (see `../SYNTHETIC-DATASET.md`).
 > This is **not** Mohammed Ibrahim Memon's Claude run, **not** graded evidence, **not**
-> Copperleaf data, and **not** real H&H Emporium or customer data. Do not
+> Copperleaf data, and **not** real Stockroom or customer data. Do not
 > copy its numbers or output into any step `work/` folder. Its job is to let
 > Mohammed Ibrahim Memon see — and test — what a conservative matching worker should do
 > *before* he runs the real job in Claude on the Copperleaf files.

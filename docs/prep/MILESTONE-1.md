@@ -40,7 +40,7 @@ In a new thread called Step 00: Read copperleaf/README.md only. Tell me in 5 lin
 - [ ] Skills self-test output saved verbatim; label simulated vs live
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -111,7 +111,7 @@ In a new thread called Step 01: Using only copperleaf/policies/credit-and-collec
 - [ ] Fresh-thread test of rule 1 before/after adding it
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -187,7 +187,7 @@ In a new thread called Step 02: Summarise copperleaf/policies/credit-and-collect
 - [ ] Markdown renders: headings/table/lists clean
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -266,7 +266,7 @@ In a new thread called Step 03: Match every payment in copperleaf/payments-week-
 - [ ] Rosa's decisions file NOT read in this step (it is step 04 start/)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -336,7 +336,7 @@ In a new thread called Step 04: Read step-04 start/rosas-decisions.md and my che
 - [ ] Exports open correctly; slides readable, memo one page
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -407,7 +407,7 @@ In a new thread called Step 05: From work/claude/figures.csv (step 04 checked fi
 - [ ] Control totals vs figures.csv
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -478,7 +478,7 @@ First save work/goal.md (audience: bank; purpose; grading guide: accuracy, trace
 - [ ] PDF = final checked version, Rosa-signable
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -549,7 +549,7 @@ Write work/brief.md first: inputs (checked figures, policy), output pack per ove
 - [ ] Simulated labelled if cloud unavailable (free route)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -619,7 +619,7 @@ In a new thread called Step 08: List every way a team member or outsider could c
 - [ ] No real channel connected to customers
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -693,7 +693,7 @@ In a new thread called Step 09: Build the month-end setup from checked figures a
 - [ ] Defence rehearsal file in this folder; privacy checklist before recording
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 

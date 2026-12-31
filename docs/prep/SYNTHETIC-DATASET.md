@@ -3,7 +3,7 @@
 > **PREP ONLY — NOT GRADED EVIDENCE, NOT COPPERLEAF, NOT REAL DATA.**
 > Northbeam Pantry Co. and Example Deli were invented from scratch for
 > rehearsal so Mohammed Ibrahim Memon can practise matching arithmetic and checks without
-> touching Copperleaf's answers or any real H&H Emporium data. Never submit
+> touching Copperleaf's answers or any real Stockroom data. Never submit
 > these numbers. In the real run every figure is traced to the Copperleaf
 > source files. The record shapes (`C099`, `INV-4900`, `PAY-9900`) follow
 > the bootcamp's own made-up-example convention in its step READMEs.

@@ -3,7 +3,7 @@
 PREP ONLY. Every row here was invented for rehearsal (see
 `../SYNTHETIC-DATASET.md` for the arithmetic). Customer `C099` "Example Deli",
 invoices `INV-4900`…`INV-4903`, payments `PAY-9900`…`PAY-9903`. Not Copperleaf,
-not H&H Emporium, not real data. Never submit these numbers.
+not Stockroom, not real data. Never submit these numbers.
 
 - `invoices.csv` — initial open 3,050 (1,200 + 800 + 450 + 600).
 - `payments.csv` — total 3,100; exact matches 2,000; needs-a-person 1,100.

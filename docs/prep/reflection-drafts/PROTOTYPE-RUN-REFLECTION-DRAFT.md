@@ -23,7 +23,7 @@ customers or real systems when the data is messy.
 [CARLO: run the commands in RUN-LOG-DEC31.md yourself — what output did you
 get, and did it match? Note the date and anything that differed.]
 [CARLO: which refusal/held case surprised you most, and why?]
-[CARLO: one rule in this prototype you would change for a real H&H / real
+[CARLO: one rule in this prototype you would change for a real Stockroom / real
 client setting, and what you would replace it with.]
 [CARLO: what this prototype does NOT prove about the real graded step, in
 your own words.]

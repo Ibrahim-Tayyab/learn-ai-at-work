@@ -52,7 +52,7 @@ Capstone checkpoints first: plan, gaps fixed, documents assembled from steps 17-
 - [ ] Changed-data rehearsal on synthetic variant Mohammed Ibrahim Memon makes (label practice)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -129,7 +129,7 @@ AI-closed for sample exams: never paste sample-exam questions into AI chat. Prom
 - [ ] Baseline from 3 sources; weakest two named with evidence
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -202,7 +202,7 @@ In a new thread called Step 26: Act as skeptical examiner on my weakest skill [C
 - [ ] Feature drill live in Claude (label simulated if unavailable)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -274,7 +274,7 @@ AI-closed timed sittings; mocks unseen, no AI help until finished, never paste m
 - [ ] Step passes on honest sittings+booking decision even if gate not yet met — note says revision plan
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
