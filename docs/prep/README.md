@@ -132,3 +132,5 @@ into the official step folder. Until that happens the label stays.
 | `defence-scripts/` | Timed 1-minute and 2-minute defence script drafts for steps 09/16/20/23/24 — rehearsal only, own voice |
 | `drafts-complete/` | Reflection, Check-yourself study, defence and milestone-packet drafts for steps 00-27, all DRAFT-labelled |
 | `b1-verified/defence-placeholder/` | PLACEHOLDER generic-voice defence media and index — not Mohammed Ibrahim Memon's voice, path kept for external links |
+
+- [REMAINING-STATUS-DRAFT.md](REMAINING-STATUS-DRAFT.md) — Q1-Q6 approved defaults, draft/pending.
