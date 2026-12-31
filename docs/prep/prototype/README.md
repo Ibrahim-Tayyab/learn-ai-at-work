@@ -2,10 +2,10 @@
 
 > **PREP ONLY — Muse-assisted, invented data.** Northbeam Pantry Co. and
 > Example Deli were made up for rehearsal (see `../SYNTHETIC-DATASET.md`).
-> This is **not** Carlo's Claude run, **not** graded evidence, **not**
+> This is **not** Mohammed Ibrahim Memon's Claude run, **not** graded evidence, **not**
 > Copperleaf data, and **not** real H&H Emporium or customer data. Do not
 > copy its numbers or output into any step `work/` folder. Its job is to let
-> Carlo see — and test — what a conservative matching worker should do
+> Mohammed Ibrahim Memon see — and test — what a conservative matching worker should do
 > *before* he runs the real job in Claude on the Copperleaf files.
 
 ![Matching flow](assets/matching-flow.svg)
@@ -17,7 +17,7 @@ duplicates and reference-less payments are held for a person, a part-payment
 is applied only from an explicit human confirmation, and every run reconciles
 (matched + needs-a-person = payments total).
 
-Does **not** prove: that any bootcamp step is done, that Carlo has run
+Does **not** prove: that any bootcamp step is done, that Mohammed Ibrahim Memon has run
 anything in Claude, or that these rules match Copperleaf's policy. In the real
 run every rule is verified against the Copperleaf handbook section in force
 and every figure is traced to a source row.
@@ -50,7 +50,7 @@ test output is recorded in `docs/TEST-RESULTS.md`.
 | `tests/test_receivables.py` | 16 unit tests (canonical dataset + edge cases) |
 | `data/` | Invented Northbeam CSVs + provenance note |
 | `docs/DESIGN.md` | Rules, authority boundary, failure modes |
-| `docs/CARLO-RUNBOOK.md` | How Carlo converts this rehearsal into his real Claude run |
+| `docs/CARLO-RUNBOOK.md` | How Mohammed Ibrahim Memon converts this rehearsal into his real Claude run |
 | `docs/TEST-RESULTS.md` | Recorded test run (command, environment, output) |
 | `assets/matching-flow.svg` | Flow diagram (also as Mermaid in `docs/DESIGN.md`) |
 | `sample-output/` | Generated reports for both rehearsal runs |

@@ -1,6 +1,6 @@
 # Design — conservative receivables matching (synthetic prototype)
 
-> PREP ONLY, Muse-assisted, invented Northbeam data. Not Carlo's Claude run,
+> PREP ONLY, Muse-assisted, invented Northbeam data. Not Mohammed Ibrahim Memon's Claude run,
 > not graded evidence, not Copperleaf policy. See `../README.md`.
 
 ## Principle
@@ -68,7 +68,7 @@ report, not buried in a chat.
 - Totals that "look right" without reconciling to the payments file.
 - In the real Copperleaf run: superseded policy rules (old terms, archived
   sheets) applied as if current — the prototype has no policy rules at all,
-  deliberately; Carlo verifies policy against the handbook in force and
+  deliberately; Mohammed Ibrahim Memon verifies policy against the handbook in force and
   quotes the section. Nothing here substitutes for that check.
 
 ## Limits

@@ -1,11 +1,11 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 23, 1min-defence, ~130-150 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT FOR MOHAMMED IBRAHIM MEMON TO RECORD** — Step 23, 1min-defence, ~140-160 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
 
 # Step 23 — incident diagnosis, one fix, rerun evidence, and my own prompt (1min-defence)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 23 defence for B1 AI at Work: incident diagnosis, one fix, rerun evidence, and my own prompt. I am working on the Copperleaf receivables job, where the worker only drafts and a person signs. [CARLO: name the deliverable on screen.]
+[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. Step 23 starts where most demos stop: something went wrong, and my job was to find out why — properly, not by guessing. [CARLO: name the deliverable on screen.]
 
-[0:20] Here is how I did it. I wrote the brief and the limits first, then I let the worker draft inside that envelope. I checked every number and claim against its source, because fluent is not the same as correct. [CARLO: show your check and result.]
+[0:20] I worked it in order. Symptom first, then the evidence, then the rule or input the worker actually used, set against the rule it should have used. Two sums I redid by hand, on screen, so the impact was a number and not a feeling. [CARLO: show your check and result.]
 
-[0:40] One failure I caught was this. [CARLO: your real example and fix.] I fixed the instruction and reran the check, so the fix is proven. The worker never approves its own work; a person signs.
+[0:40] Then one fix. Not five changes at once — one, so the rerun could prove it. [CARLO: your real example and fix.] Totals before, totals after, same data. I also carried the same envelope into a different job afterwards, to prove the fix was a method and not a patch for one file.
 
-[0:55] If the data changed tomorrow, I would recheck sources, totals, and exceptions before trusting anything. Thank you.
+[0:55] The lesson I keep: diagnose from evidence, change one thing, and let the rerun argue for you. Thank you.

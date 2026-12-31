@@ -3,6 +3,7 @@
 > PREP ONLY — NOT GRADED EVIDENCE. Official text wins over this summary.
 
 ## SUBMITTING.md (upstream, "under development", form TODO)
+
 - Fork, clone in GitHub Desktop ("For my own purposes"), sync before each step
   (Sync fork → Update branch, Fetch, Pull), never edit bootcamp-owned files
   (`README.md`, `AGENTS.md`, `SUBMITTING.md`, step READMEs, `copperleaf/`).
@@ -41,6 +42,7 @@
   one change made, from step 21 one own prompt. Talk, don't read AI script.
 
 ## AGENTS.md (teacher/workflow standard)
+
 - AI teaches one small piece at a time in Claude Code/OpenCode project; learner
   fork check first (origin must not be panaversity), first unfinished step is today.
 - Local-first human-in-loop: GitHub Desktop clone, Claude project linked to
@@ -65,7 +67,7 @@
 - One named thread + `work/my-checks.md` per step from 5 (Check/How/Result;
   Claude writes rows on `Log:`, never fills Result); start/ logs in 05/07/09/12/13/15.
 - Finish: Claude asks NOTES + 3 reflection questions one at a time, writes
-  Carlo's own words, notes-template layout (route, hours class/home/total,
+  Mohammed Ibrahim Memon's own words, notes-template layout (route, hours class/home/total,
   answers, Check-yourself by 6 domains, reflection).
 - Work-checker from step 03: code computes (inspect/selftest/total/compare/
   ages/allocations/figures/files), reports saved unedited, Claude review beside.
@@ -74,7 +76,8 @@
   never open Answers/mock answers before he answers).
 - Capstone built in checkpoints 20/22/23; steps 25–27 exam (below).
 
-## Routes (choose + record; Carlo decision)
+## Routes (choose + record; Mohammed Ibrahim Memon decision)
+
 - Free: no subscription, ordinary chats, attach/zip, save outputs himself,
   sheets as doc table, scheduled/connector/cloud simulated+labelled, can pass.
 - Professional (recommended): Claude Pro+, project linked to folder, live
@@ -86,6 +89,7 @@
   changed-data/25–27. Record route + hours every NOTES.
 
 ## Exam steps 25–27 (separate from 3 Jan 2027 PCAO-F sitting)
+
 - 25: exam facts vs Appendix C, readiness from steps 1–23, practice-in-claude,
   patterns, words, basic-resit + sitting-1 screenshots, missed, baseline, weakest 2.
 - 26: spread ≥3 days; revision plan before/after scores, explain-it, 12 practice

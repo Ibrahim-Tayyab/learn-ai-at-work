@@ -7,9 +7,9 @@
 
 ## Two tracks, never conflated
 
-Carlo's PCAO-F exam is Sunday 3 January 2027 at IT Marquee, existing
+Mohammed Ibrahim Memon's PCAO-F exam is Sunday 3 January 2027 at IT Marquee, existing
 registration/batch carried forward (per the GIAIC announcement forwarded
-29 Dec 2026 — Carlo to confirm batch with admin). Graded steps 25–27
+29 Dec 2026 — Mohammed Ibrahim Memon to confirm batch with admin). Graded steps 25–27
 require sample-exam sittings and Mock A/B spaced at least 3 days apart,
 after the capstone; that cannot honestly be completed before 3 Jan
 alongside steps 1–24. So:
@@ -51,13 +51,13 @@ recorded as a step 25–27 sitting unless it truly meets the step rules
    (Mock B aim ≥80%, no domain <70%, supervised if an instructor runs
    one), `trend.md`, note for Amira, booking decision. Step 27 passes on
    honest sittings plus the booking decision even if the gate is not yet
-   met; if it is not met, the note says what Carlo will revise and he
+   met; if it is not met, the note says what Mohammed Ibrahim Memon will revise and he
    keeps sitting before booking.
 
 ## Changed-data check (milestone 6, pass/fail, compulsory)
 
 After milestone 6 submission the graders send changed Copperleaf files
-(amounts, payments and credit limits differ). Within 48 hours Carlo reruns
+(amounts, payments and credit limits differ). Within 48 hours Mohammed Ibrahim Memon reruns
 the same brief, authority envelope and review contract on the new data and
 checks the result: live on a call with a grader watching, or one
 continuous uncut screen recording (≤10 min) starting by opening the file
@@ -65,12 +65,12 @@ they sent. If the capstone used his own role, he runs the step 20
 Copperleaf worker instead. It is pass/fail and graduation needs a pass.
 
 Prep now: keep brief/envelope/review contract versioned in the fork, keep
-a check-log template ready, practise a rerun on a synthetic variant Carlo
+a check-log template ready, practise a rerun on a synthetic variant Mohammed Ibrahim Memon
 makes himself (labelled practice, never presented as the grader run),
 test the recording setup, keep the privacy checklist ready. Never edit raw
 outputs; add a dated correction and rerun if something is wrong.
 
-## Carlo inputs for this plan
+## Mohammed Ibrahim Memon inputs for this plan
 
 - [ ] Confirm 3 Jan batch/time/venue and registration carried forward
 - [ ] Real sitting screenshots and domain scores (results pages only)

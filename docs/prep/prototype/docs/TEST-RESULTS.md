@@ -1,7 +1,7 @@
 # Test results — synthetic prototype (recorded run)
 
 > PREP ONLY, Muse-assisted, invented Northbeam data. This records a
-> local prototype test run on 30 December 2026. It is not Carlo's Claude
+> local prototype test run on 30 December 2026. It is not Mohammed Ibrahim Memon's Claude
 > run and not graded evidence.
 
 - Command: `python3 -m unittest discover -s tests -v` (from `docs/prep/prototype/`)

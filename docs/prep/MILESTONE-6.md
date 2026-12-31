@@ -1,6 +1,6 @@
 # Milestone 6: Prove it — conversion prep (steps 24–27)
 
-> **PREP ONLY — NOT GRADED EVIDENCE.** Muse-assisted checklists, run order and labelled synthetic examples so Carlo can do each step for real in Claude on the Copperleaf files. Nothing here was run by Carlo, and no score, reflection or defence is claimed. Official step READMEs and `SUBMITTING.md` prevail over this file. Do not copy synthetic examples into step `work/` folders.
+> PREP ONLY — not graded evidence; Muse-assisted prep for Mohammed Ibrahim Memon. See docs/prep/README.md.
 
 **Milestone gate:** Step 24 defence (≤10 min), tag `milestone-6-done` after real work, then the changed-data check within 48h of submission. See `CONVERSION-CHECKLIST.md` for the per-step loop and submission fields.
 
@@ -8,7 +8,7 @@
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-24-capstone · About 9½ to 13 hours
 
-**Carlo's decision in this step:** Capstone job (Copperleaf recommended), service/price paragraph, ChatGPT run vs transfer plan. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Capstone job (Copperleaf recommended), service/price paragraph, ChatGPT run vs transfer plan. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -39,17 +39,17 @@ Capstone checkpoints first: plan, gaps fixed, documents assembled from steps 17-
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-24-capstone/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-24-capstone/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step24-capstone-run.png + defence link` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Rubric: 6 criteria, ≥Meets each, ≥14/18; review contract pre-run
 - [ ] Audit pack traces claim→source→check→verdict for Amira
-- [ ] Sell paragraph: service/to whom/price per result — Carlo decision, after required reading
+- [ ] Sell paragraph: service/to whom/price per result — Mohammed Ibrahim Memon decision, after required reading
 - [ ] Portability honest: ChatGPT run real or transfer plan 'planned, not tested'
-- [ ] Changed-data rehearsal on synthetic variant Carlo makes (label practice)
+- [ ] Changed-data rehearsal on synthetic variant Mohammed Ibrahim Memon makes (label practice)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
 - [ ] Nothing sent outside Copperleaf; no real H&H/customer data; no passwords/tokens.
@@ -67,15 +67,17 @@ Capstone checkpoints first: plan, gaps fixed, documents assembled from steps 17-
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
 - [ ] **Changed-data check:** done within 48 hours of receiving the files, supervised or in one continuous recording (you can't graduate without it)
 - [ ] **Required reading:** you read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, and `NOTES.md` says in a short paragraph which service you would sell first, to whom, and at what price per result
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Capstone pack draft (synthetic)
+
 Job: weekly receivables run end-to-end. Plan: reuse brief v17, review contract v18, envelope v19, KSoR v20; gaps list. Audit pack: outcome, totals, exceptions, governance, checks, verdict, what Rosa signs. Hand-check two numbers: e.g. open 1,050=450+600; matched 2,000 of 3,100 payments (rehearsal arithmetic). Service paragraph: [Carlo decides service/customer/price after reading — blank, not invented].
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Capstone job (Copperleaf recommended), service/price paragraph, ChatGPT run vs transfer plan: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -85,7 +87,7 @@ Job: weekly receivables run end-to-end. Plan: reuse brief v17, review contract v
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-25-know-the-exam · About 5½ to 7½ hours
 
-**Carlo's decision in this step:** Which exams Carlo will take; weakest domains from real data. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Which exams Mohammed Ibrahim Memon will take; weakest domains from real data. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -115,11 +117,11 @@ AI-closed for sample exams: never paste sample-exam questions into AI chat. Prom
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-25-know-the-exam/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-25-know-the-exam/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `sitting-1.png + basic-resit.png (real results pages only)` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Exam facts checked against Appendix C page line by line
 - [ ] Readiness edges: lowest/highest domain verified against NOTES
@@ -141,16 +143,18 @@ AI-closed for sample exams: never paste sample-exam questions into AI chat. Prom
 - [ ] **Checked:** every correction to `exam-facts.md` found on the Appendix C page, `readiness.md` checked at its edges, and every quoted line in `practice-in-claude.md` found in its file
 - [ ] `NOTES.md`: both sample exam scores by domain, compared with step 12, and your two weakest domains
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Exam-facts draft shape (verify Appendix C in run — no facts asserted here beyond bootcamp structure)
-Exams: PCAO-F Basic Concepts, PCAO-F full, CCAO-F. Columns: format, domains, pass/gate, route matched to steps, Carlo decision. Readiness table: domain | scores steps1-23 | average | <70% re-read. Baseline: Check-yourself + Basic resit + sitting1 → weakest two [from real scores only].
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Which exams Carlo will take; weakest domains from real data: ___
+Exams: PCAO-F Basic Concepts, PCAO-F full, CCAO-F. Columns: format, domains, pass/gate, route matched to steps, Mohammed Ibrahim Memon decision. Readiness table: domain | scores steps1-23 | average | <70% re-read. Baseline: Check-yourself + Basic resit + sitting1 → weakest two [from real scores only].
+
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Which exams Mohammed Ibrahim Memon will take; weakest domains from real data: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___
@@ -159,7 +163,7 @@ Exams: PCAO-F Basic Concepts, PCAO-F full, CCAO-F. Columns: format, domains, pas
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-26-revise-weak-domains · About 8½ to 11 hours.
 
-**Carlo's decision in this step:** Weak skills from real baseline; feature choices. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Weak skills from real baseline; feature choices. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -186,11 +190,11 @@ In a new thread called Step 26: Act as skeptical examiner on my weakest skill [C
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-26-revise-weak-domains/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-26-revise-weak-domains/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step26-feature-drill.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Every counted key checked by finding deciding sentence in book
 - [ ] Before/after Check-yourself redone AI-closed
@@ -212,15 +216,17 @@ In a new thread called Step 26: Act as skeptical examiner on my weakest skill [C
 - [ ] **Checked:** every grouping's quoted map line found by you, and every answer key you counted checked by finding its deciding sentence in the book section
 - [ ] `NOTES.md`: what moved, what didn't, and what you will watch for in step 27
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Revision draft shape
-Weak skill → Appendix C map line (quoted, found by Carlo) → lesson re-read → practice in Claude → Check-yourself redo before/after → still weak? Practice-question shape: scenario, 4 options, Carlo answer, why wrong options wrong, pattern, book section. [No questions copied from sample exams/mocks.]
 
-#### Carlo-only blanks (never filled by Muse)
+Weak skill → Appendix C map line (quoted, found by Mohammed Ibrahim Memon) → lesson re-read → practice in Claude → Check-yourself redo before/after → still weak? Practice-question shape: scenario, 4 options, Mohammed Ibrahim Memon answer, why wrong options wrong, pattern, book section. [No questions copied from sample exams/mocks.]
+
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Weak skills from real baseline; feature choices: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -230,7 +236,7 @@ Weak skill → Appendix C map line (quoted, found by Carlo) → lesson re-read �
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-27-timed-practice · About 10 to 12 hours
 
-**Carlo's decision in this step:** Booking decision + exam-day plan (Carlo). [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Booking decision + exam-day plan (Mohammed Ibrahim Memon). [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -256,11 +262,11 @@ AI-closed timed sittings; mocks unseen, no AI help until finished, never paste m
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-27-timed-practice/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-27-timed-practice/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `sitting-2.png, mock reviews (real only)` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Gate: 2 consecutive ≥85%, no domain <75%; Mock B aim 80%, no domain <70%
 - [ ] Sittings/mocks ≥3 days apart; dates real
@@ -281,21 +287,23 @@ AI-closed timed sittings; mocks unseen, no AI help until finished, never paste m
 - [ ] **Checked:** the scores that decide something (your two latest sittings and both mocks) against their screenshots and reviews, and the gate against your two latest sittings
 - [ ] `NOTES.md`: the note for Amira: whether you met the readiness gate, and the exam you will book and when (or what you will revise first)
 - [ ] `NOTES.md`: your route, your hours in class, at home and in total, and how many sittings (they help us correct the time estimates)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `milestone-6-done` and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Trend draft shape (blank scores)
+
 | Sitting | Date (real) | Overall | Weakest domain | Revised between |
 |1|___|___|___|—|
 |2|___|___|___|___|
 |Mock A|___|___|___|___|
 |Mock B|___|___|___|___|
-Gate decision: [Carlo, from real numbers]. Exam-day plan: travel, ID, timing, pace per question, flag-and-return rule — Carlo writes.
+Gate decision: [Carlo, from real numbers]. Exam-day plan: travel, ID, timing, pace per question, flag-and-return rule — Mohammed Ibrahim Memon writes.
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Booking decision + exam-day plan (Carlo): ___
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Booking decision + exam-day plan (Mohammed Ibrahim Memon): ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___

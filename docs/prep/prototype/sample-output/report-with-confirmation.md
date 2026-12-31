@@ -1,6 +1,6 @@
 # Receivables matching report — SYNTHETIC (Northbeam Pantry Co., invented)
 
-> PREP ONLY. Muse-assisted prototype on invented data. Not Carlo's
+> PREP ONLY. Muse-assisted prototype on invented data. Not Mohammed Ibrahim Memon's
 > Claude run, not graded evidence, not Copperleaf, not real data.
 > Nothing here is sent to a customer; a person reviews and signs.
 

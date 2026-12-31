@@ -13,10 +13,10 @@
 5. **Check-yourself exceptions unclear** — 10/24/25/26/27 have no own round;
    12 adds Basic Concepts sample. Fixed: matrix column.
 6. **Defence media absent** — outlines/scripts only. Fixed: labelled generic-TTS
-   PLACEHOLDER audio+video 9/16/20/23/24 + transcripts (NOT Carlo voice).
-7. **Carlo actions scattered** — Fixed: CARLO-ACTIONS-EXACT in order.
+   PLACEHOLDER audio+video 9/16/20/23/24 + transcripts (NOT Mohammed Ibrahim Memon voice).
+7. **Mohammed Ibrahim Memon actions scattered** — Fixed: CARLO-ACTIONS-EXACT in order.
 8. **Prototype status** — recorded 16 tests existed; arithmetic now independently
    recomputed from CSVs. Fixed: PROTOTYPE-VERIFICATION.
-No gap that Muse can close remains in prep. Remaining items are Carlo/admin
+No gap that Muse can close remains in prep. Remaining items are Mohammed Ibrahim Memon/admin
 only (real runs, verdicts, scores, hours, reflections, voice, accounts, form,
 grader changed-data files) — closing them in prep would be fabrication.

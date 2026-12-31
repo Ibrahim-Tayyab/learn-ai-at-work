@@ -1,6 +1,6 @@
-# Carlo inputs needed — Bootcamp 1 (in order; nothing else blocks prep)
+# Mohammed Ibrahim Memon inputs needed — Bootcamp 1 (in order; nothing else blocks prep)
 
-> **PREP ONLY — NOT GRADED EVIDENCE.** These are the things only Carlo (or
+> **PREP ONLY — NOT GRADED EVIDENCE.** These are the things only Mohammed Ibrahim Memon (or
 > admin) can supply. Muse cannot fill any of them in: decisions,
 > reflections, AI-closed scores and defences written by an AI do not count.
 

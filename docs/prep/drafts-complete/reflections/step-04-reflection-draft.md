@@ -1,14 +1,18 @@
 # Step 04 Reflection DRAFT — One Job, Three Deliverables
-> **DRAFT FOR CARLO APPROVE/EDIT — NOT CARLO'S WORDS YET.** Muse-assisted draft, 30 Dec 2026. Carlo must rewrite in his own words after doing the real step, fill every `[CARLO: ...]`, and delete this banner only then. No evidence, score, hour or result is claimed here.
+
+> DRAFT — prep, not graded; written by Muse for Mohammed Ibrahim Memon to approve/edit and fill every [CARLO: ...] after the real step. See docs/prep/README.md.
 
 ## Draft to approve/edit (replace bracketed parts with real experience)
+
 This step was about sheet, memo and slides from the same checked figures. The main idea I am taking from it is that same numbers, three audiences: consistency across artifacts is itself a check.
 [CARLO: in 2–3 sentences, what you actually ran in Claude, on which Copperleaf files, and what came out.]
 [CARLO: the check you personally did — number redone/traced, quote found, or comparison made — and its real result.]
 [CARLO: one thing the AI got wrong, nearly got wrong, or that surprised you, and how you caught it. If nothing, say what you tested to be sure.]
 [CARLO: one decision that was yours (not the AI's) and why you chose it.]
 Next time I would [CARLO: one concrete change]. This connects to the next step because [CARLO: link].
-## Carlo fill-in (real values only)
+
+## Mohammed Ibrahim Memon fill-in (real values only)
+
 - Route/tools actually used: ___
 - Hours (real): ___  Date done: ___
 - Deliverables saved in step work/: ___

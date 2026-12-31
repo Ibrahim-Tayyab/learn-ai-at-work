@@ -15,6 +15,6 @@
 | defence-placeholder/step-24-defence-PLACEHOLDER-NOT-CARLO-VOICE.mp3 | 116.3s (1:56) | 1396675 | audio:mp3 | rc=0 | 357a7ccda2f8a57d |
 | defence-placeholder/step-24-defence-PLACEHOLDER-NOT-CARLO-VOICE.mp4 | 118.1s (1:58) | 1697629 | video:h264,audio:aac | rc=0 | 7f17122c9f424d8e |
 
-Limits: steps 9/16/20/23 placeholders under 5:00, step 24 under 10:00 — all inside official defence limits, but still PLACEHOLDER NOT CARLO VOICE, never submit.
+Limits: steps 9/16/20/23 placeholders under 5:00, step 24 under 10:00 — all inside official defence limits, but still PLACEHOLDER NOT MOHAMMED IBRAHIM MEMON VOICE, never submit.
 
 Docs: README, REQUIREMENT-MATRIX, CROSS-CUTTING-AUDIT, CLOUD-SETUP-RUNBOOK, GAPS-FIXED, CARLO-ACTIONS-EXACT, PROTOTYPE-VERIFICATION, defence-placeholder/README + 5 transcripts.

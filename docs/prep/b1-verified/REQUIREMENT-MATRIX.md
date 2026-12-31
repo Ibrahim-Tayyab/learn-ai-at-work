@@ -1,8 +1,8 @@
 # Requirement matrix — B1 AI at Work, steps 00–27 (verified 30 Dec 2026)
 
-> **PREP ONLY — NOT GRADED EVIDENCE.** Official source: `panaversity/learn-ai-at-work` local `b1-upstream` (HEAD 7eb6a1f at audit), each step `README.md` *What you will make* + *Submission checklist*, `SUBMITTING.md`, `AGENTS.md`. Fork: https://github.com/Ibrahim-Tayyab/learn-ai-at-work. Every official deliverable filename below was machine-checked present by name in prep (`docs/prep/MILESTONE-*.md`, step `work/RUN-SCRIPT.md`/`CHECKLIST.md`, drafts, prototype): **28/28 steps, 0 missing filenames**. That is prep coverage, not completion. Graded readiness remains **0%** until Carlo runs each step in Claude, checks it himself, and writes NOTES/reflection/scores in his own words.
+> **PREP ONLY — NOT GRADED EVIDENCE.** Official source: `panaversity/learn-ai-at-work` local `b1-upstream` (HEAD 7eb6a1f at audit), each step `README.md` *What you will make* + *Submission checklist*, `SUBMITTING.md`, `AGENTS.md`. Fork: https://github.com/Ibrahim-Tayyab/learn-ai-at-work. Every official deliverable filename below was machine-checked present by name in prep (`docs/prep/MILESTONE-*.md`, step `work/RUN-SCRIPT.md`/`CHECKLIST.md`, drafts, prototype): **28/28 steps, 0 missing filenames**. That is prep coverage, not completion. Graded readiness remains **0%** until Mohammed Ibrahim Memon runs each step in Claude, checks it himself, and writes NOTES/reflection/scores in his own words.
 
-Status key: **PASS-PREP** = prep artifact exists and matches official shape. **BLOCKED-CARLO** = only Carlo/admin can do it (real run, verdict, score, voice, account, form). No row is a graded pass.
+Status key: **PASS-PREP** = prep artifact exists and matches official shape. **BLOCKED-CARLO** = only Mohammed Ibrahim Memon/admin can do it (real run, verdict, score, voice, account, form). No row is a graded pass.
 
 | Step | Milestone | Official deliverables (filenames) | Check yourself | Defence | Tag/commit | Status |
 |---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Status key: **PASS-PREP** = prep artifact exists and matches official shape. **B
 | Fork/clone, no PRs | Work in own fork, never PR to upstream, don't edit bootcamp files | PASS-PREP (fork verified via GitHub API 30 Dec: fork=true, main bcab267d); BLOCKED-CARLO clone on his laptop |
 | Milestones 1–6 | Steps 1–9/10–12/13–16/17–20/21–23/24–27, tag milestone-N-done, submit 6× | PASS-PREP packets in drafts-complete/milestones; BLOCKED admin form (TODO upstream) |
 | Grading | Each milestone /10 pass 7; overall /500, 360+ ranking; defence pass/fail; capstone ≥Meets all 6 + ≥14/18 | PASS-PREP documented; no score claimed |
-| Auto-fail | Real data, invented figure/citation as checked, simulated/transfer as live, person-only action done by AI, copied work | PASS-PREP labelled everywhere; Carlo must keep it so |
+| Auto-fail | Real data, invented figure/citation as checked, simulated/transfer as live, person-only action done by AI, copied work | PASS-PREP labelled everywhere; Mohammed Ibrahim Memon must keep it so |
 | Data | Copperleaf fictional or synthetic from scratch only; public fork; no secrets | PASS-PREP Northbeam synthetic only |
 | Privacy screenshot/recording | DND on, nothing else open, no account/secrets/files/messages, synthetic only, watched back | PASS-PREP in runbook; BLOCKED-CARLO per capture |
 | ChatGPT | Optional, no points; second opinion may be fresh Claude; capstone Exceeds needs real ChatGPT run, transfer plan = Meets max | PASS-PREP |
@@ -53,6 +53,6 @@ Status key: **PASS-PREP** = prep artifact exists and matches official shape. **B
 | Commit-before-run | 11 4d-plan, 15 first-10, 18 review-contract, 19 inbox contract, 21 job sheets, 23 transfer contract, 24 review contract (6 goal before draft) | PASS-PREP; BLOCKED-CARLO commit order in his history |
 | Capstone checkpoints | 20 choose job, 22 gaps, 23 bring docs forward/settle gaps → step-24 work/ | PASS-PREP; BLOCKED-CARLO |
 | Capstone extra | Required-reading service paragraph (service/to whom/price per result), prompts.md, audit pack, self-assessment | PASS-PREP; BLOCKED-CARLO decision/price |
-| Changed-data | After M6, changed Copperleaf within 48h, same brief/envelope/contract, live grader or one uncut ≤10-min recording opening their file; pass/fail graduation | PASS-PREP plan; BLOCKED grader files + Carlo rerun |
+| Changed-data | After M6, changed Copperleaf within 48h, same brief/envelope/contract, live grader or one uncut ≤10-min recording opening their file; pass/fail graduation | PASS-PREP plan; BLOCKED grader files + Mohammed Ibrahim Memon rerun |
 | Exam 25–27 | Sittings ≥3 days apart, gate 2 in row ≥85% overall no domain <75%, mocks A/B unseen 70q ≥3 days apart, Mock B aim ≥80% no domain <70%, booking decision; step 27 can pass without gate met | PASS-PREP plan; BLOCKED-CARLO honest sittings. Jan 3 PCAO-F is separate track, not conflated |
-| Defences 9/16/20/23/24 | Own voice screen recording, talk don't read AI script, 5 points (works, claim trace, governance, change, prompt from 21+), unlisted link opens signed-out | PLACEHOLDER media only in defence-placeholder (generic TTS, NOT Carlo); BLOCKED-CARLO re-record |
+| Defences 9/16/20/23/24 | Own voice screen recording, talk don't read AI script, 5 points (works, claim trace, governance, change, prompt from 21+), unlisted link opens signed-out | PLACEHOLDER media only in defence-placeholder (generic TTS, NOT Mohammed Ibrahim Memon); BLOCKED-CARLO re-record |

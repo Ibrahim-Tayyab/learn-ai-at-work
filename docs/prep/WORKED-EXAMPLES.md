@@ -3,7 +3,7 @@
 > **PREP ONLY — NOT GRADED EVIDENCE.** Every artifact below is a Muse-made
 > rehearsal on the invented Northbeam Pantry Co. dataset
 > (`SYNTHETIC-DATASET.md`), showing the shape and standard of each kind of
-> deliverable. Carlo does not copy these into step `work/` folders. In the
+> deliverable. Mohammed Ibrahim Memon does not copy these into step `work/` folders. In the
 > real run he produces the Copperleaf version in Claude, checks it against
 > the Copperleaf sources, and records his own verdicts. Blanks marked
 > `[Carlo: …]` are decisions only he makes.
@@ -56,7 +56,7 @@ result. Pass lines, rehearsal values: (1) control totals reconcile to the
 cent; (2) a sample of matches traced row-by-row to source, zero mismatches;
 (3) every exception from the raw file appears in needs-a-person, none
 invented; (4) every policy statement quotes a section in force, superseded
-rules absent. Verdict is Carlo's: pass, or fix-and-rerun with the finding
+rules absent. Verdict is Mohammed Ibrahim Memon's: pass, or fix-and-rerun with the finding
 logged. `[Carlo: sample size and verdict]`
 
 ## 5. Authority envelope (shape of step 19)

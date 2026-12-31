@@ -1,17 +1,19 @@
 # Prototype-run reflection DRAFT — B1 AI at Work
 
-> **DRAFT FOR CARLO REVIEW — not final, not graded evidence.**
+> **DRAFT FOR MOHAMMED IBRAHIM MEMON REVIEW — not final, not graded evidence.**
 > Written by Muse from the actual prep-prototype run logged in
-> `../RUN-LOG-DEC31.md` (2026-12-31 (Asia/Karachi, early morning PKT)). Carlo: rewrite in your own words after you
+> `../RUN-LOG-DEC31.md` (2026-12-31 (Asia/Karachi, early morning PKT)). Mohammed Ibrahim Memon: rewrite in your own words after you
 > run/reproduce this yourself, fill every `[CARLO: ...]`, and only then use
 > any of it in a step folder. Nothing here claims a personal experience,
 > score, interview or completed step.
 
 ## What actually ran (verifiable)
+
 16 unit tests; synthetic Northbeam receivables matching reconciles (payments 3100 = matched 2000 + needs-a-person 1100 without confirmation; 2300/800 with human-confirmed part-payment). Duplicates, reference-less and mismatched payments are held for a person, never auto-applied.
 Full commands, exit statuses and output: `../RUN-LOG-DEC31.md`.
 
 ## Draft reflection (edit freely)
+
 The prep prototype shows the safety shape this bootcamp keeps asking for:
 the worker proposes, a person approves, and anything ambiguous is held
 instead of guessed. The tests that matter most are the refusal cases, not

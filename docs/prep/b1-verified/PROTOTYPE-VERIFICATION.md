@@ -1,6 +1,6 @@
 # Prototype verification — synthetic Northbeam (30 Dec 2026)
 
-> PREP ONLY, invented data, not Carlo's Claude run, not Copperleaf, not evidence.
+> PREP ONLY, invented data, not Mohammed Ibrahim Memon's Claude run, not Copperleaf, not evidence.
 > Location: `docs/prep/prototype/` (pushed earlier, tag prep-b1-prototype-tested).
 
 - Recorded run in `prototype/docs/TEST-RESULTS.md`: Python 3.12.3 stdlib only,
@@ -14,4 +14,4 @@
   needs-a-person 800, open 150+600=750. Matches sample-output headlines exactly.
 - Rules shown: duplicate/reference-less held, part-payment only on explicit
   human confirmation, worker drafts/person signs, never sends/writes off.
-- Does not prove any bootcamp step; Carlo reruns real job in Claude on Copperleaf.
+- Does not prove any bootcamp step; Mohammed Ibrahim Memon reruns real job in Claude on Copperleaf.

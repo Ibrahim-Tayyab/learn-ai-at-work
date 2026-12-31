@@ -1,7 +1,7 @@
 # Conversion checklist — prep to graded work, milestone by milestone
 
 > **PREP ONLY — NOT GRADED EVIDENCE.** A milestone converts from prep to
-> graded work only when every step in it was really run by Carlo in Claude,
+> graded work only when every step in it was really run by Mohammed Ibrahim Memon in Claude,
 > checked, written up in his own words, committed and pushed in this fork,
 > and (where listed) defended in his own voice. Until then its status is
 > "prep ready, graded 0%". Official source: `SUBMITTING.md` §§6–10.
@@ -9,15 +9,15 @@
 ## Every step, every milestone (the conversion loop)
 
 - [ ] Fork synced before the step; bootcamp files untouched
-- [ ] Job run in Claude by Carlo (free or professional route, recorded)
+- [ ] Job run in Claude by Mohammed Ibrahim Memon (free or professional route, recorded)
 - [ ] Deliverables saved in the step's `work/` folder, exported as files
       where the step made them in an app (sheet/doc/slides)
-- [ ] Checks actually run and logged in `work/my-checks.md` with Carlo's
+- [ ] Checks actually run and logged in `work/my-checks.md` with Mohammed Ibrahim Memon's
       own Result wording; numbers traced to source, not to another AI
 - [ ] Check-yourself round done AI-closed; scores by domain in `NOTES.md`,
       re-read list for any domain under 70% (steps 10, 25–27 differ —
       see their milestone files)
-- [ ] `NOTES.md` in Carlo's own words: what he made, choices, what he
+- [ ] `NOTES.md` in Mohammed Ibrahim Memon's own words: what he made, choices, what he
       checked and changed, route, hours (class/home/total), reflection
 - [ ] Screenshot privacy-checked (DND on, one window, no email/phone/
       sidebar/secrets/private messages, synthetic/Copperleaf data only)
@@ -35,7 +35,7 @@
 | 2. The big picture and judgment | 10–12 | None (step 12 deep-checked) | `milestone-2-done` | Steps 10–12 converted; step 10 exam route in `NOTES.md`; step 12 claims sorted fact/inference/assumption with evidence |
 | 3. Describe an AI Worker | 13–16 | Step 16, ≤5 min | `milestone-3-done` | Role Contract carried forward and versioned each step; architecture map + move test done; defence recorded |
 | 4. Set it up before it starts | 17–20 | Step 20, ≤5 min | `milestone-4-done` | Four-part brief iterated with record; review contract committed before its run; authority envelope with rungs/numbers; five KSoR concepts approved/versioned; defence recorded |
-| 5. Run, govern and fix | 21–23 | Step 23, ≤5 min | `milestone-5-done` | Recurring jobs defined with triggers/limits/checker; governance record + de-identified copy; incident diagnosed, one fix, rerun checked; required transfer challenge done; defence recorded (incl. Carlo's own prompt, required from step 21) |
+| 5. Run, govern and fix | 21–23 | Step 23, ≤5 min | `milestone-5-done` | Recurring jobs defined with triggers/limits/checker; governance record + de-identified copy; incident diagnosed, one fix, rerun checked; required transfer challenge done; defence recorded (incl. Mohammed Ibrahim Memon's own prompt, required from step 21) |
 | 6. Prove it | 24–27 | Step 24, ≤10 min, then changed-data check | `milestone-6-done` | Capstone pack complete (plan, brief, KSoR, envelope, review contract committed before run, run record, review, audit pack, service-to-sell paragraph); steps 25–27 honest sittings (see `EXAM-AND-CHANGED-DATA.md`); defence recorded; changed-data rerun within 48h of submission |
 
 ## Submitting each milestone (once admin gives the form)

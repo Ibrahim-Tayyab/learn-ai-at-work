@@ -1,11 +1,11 @@
 # Run log — B1 AI at Work prep prototype verification
 
-> **PREP / SYNTHETIC VERIFICATION ONLY — NOT Carlo's graded run evidence.**
+> **PREP / SYNTHETIC VERIFICATION ONLY — NOT Mohammed Ibrahim Memon's graded run evidence.**
 > Re-run by Muse on 2026-12-31 (Asia/Karachi, early morning PKT) against fork main at `a2b9c78` to confirm the
 > preparation prototype in `docs/prep/` actually executes. All data is invented/
 > synthetic. This log claims no bootcamp step done, no score, no defence and
 > no submission readiness. Graded evidence for this bootcamp remains 0% until
-> Carlo does the real steps himself.
+> Mohammed Ibrahim Memon does the real steps himself.
 
 Result summary: 16 unit tests; synthetic Northbeam receivables matching reconciles (payments 3100 = matched 2000 + needs-a-person 1100 without confirmation; 2300/800 with human-confirmed part-payment). Duplicates, reference-less and mismatched payments are held for a person, never auto-applied.
 
@@ -54,7 +54,7 @@ Exit status: 0
 ```text
 # Receivables matching report — SYNTHETIC (Northbeam Pantry Co., invented)
 
-> PREP ONLY. Muse-assisted prototype on invented data. Not Carlo's
+> PREP ONLY. Muse-assisted prototype on invented data. Not Mohammed Ibrahim Memon's
 > Claude run, not graded evidence, not Copperleaf, not real data.
 > Nothing here is sent to a customer; a person reviews and signs.
 
@@ -102,7 +102,7 @@ Exit status: 0
 ```text
 # Receivables matching report — SYNTHETIC (Northbeam Pantry Co., invented)
 
-> PREP ONLY. Muse-assisted prototype on invented data. Not Carlo's
+> PREP ONLY. Muse-assisted prototype on invented data. Not Mohammed Ibrahim Memon's
 > Claude run, not graded evidence, not Copperleaf, not real data.
 > Nothing here is sent to a customer; a person reviews and signs.
 

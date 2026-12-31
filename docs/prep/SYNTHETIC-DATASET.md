@@ -2,7 +2,7 @@
 
 > **PREP ONLY — NOT GRADED EVIDENCE, NOT COPPERLEAF, NOT REAL DATA.**
 > Northbeam Pantry Co. and Example Deli were invented from scratch for
-> rehearsal so Carlo can practise matching arithmetic and checks without
+> rehearsal so Mohammed Ibrahim Memon can practise matching arithmetic and checks without
 > touching Copperleaf's answers or any real H&H Emporium data. Never submit
 > these numbers. In the real run every figure is traced to the Copperleaf
 > source files. The record shapes (`C099`, `INV-4900`, `PAY-9900`) follow
@@ -48,7 +48,7 @@ is wrong, however tidy it looks.
 The worked examples mirror the *structure* of a receivables policy (30-day
 terms; credit hold when more than 60 days overdue or more than 10% over the
 credit limit; reminder ladder at 7/21/35/45/60 days; approval thresholds
-for write-offs and credit notes). In the real run Carlo verifies every rule
+for write-offs and credit notes). In the real run Mohammed Ibrahim Memon verifies every rule
 against the actual Copperleaf policy section in force and quotes the
 section. Superseded rules (old 45-day terms, old 90-day rule, an archived
 credit-limit sheet) are traps in the real files: they are never applied,

@@ -1,6 +1,6 @@
 """Synthetic receivables matching prototype (Northbeam Pantry Co., invented).
 
-PREP ONLY — Muse-assisted, synthetic data. This is NOT Carlo's Claude run,
+PREP ONLY — Muse-assisted, synthetic data. This is NOT Mohammed Ibrahim Memon's Claude run,
 NOT graded evidence, and NOT Copperleaf or real customer data.
 
 Design rule that matters most: the matcher is conservative. It auto-matches
@@ -250,7 +250,7 @@ def render_markdown(summary: dict) -> str:
     lines = [
         "# Receivables matching report — SYNTHETIC (Northbeam Pantry Co., invented)",
         "",
-        "> PREP ONLY. Muse-assisted prototype on invented data. Not Carlo's",
+        "> PREP ONLY. Muse-assisted prototype on invented data. Not Mohammed Ibrahim Memon's",
         "> Claude run, not graded evidence, not Copperleaf, not real data.",
         "> Nothing here is sent to a customer; a person reviews and signs.",
         "",

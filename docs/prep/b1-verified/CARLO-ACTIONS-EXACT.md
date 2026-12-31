@@ -1,13 +1,13 @@
-# Exact remaining actions — Carlo / admin only (in order)
+# Exact remaining actions — Mohammed Ibrahim Memon / admin only (in order)
 
 > Nothing here can be done by Muse without fabrication. Prep is ready;
 > graded work starts at action 3.
 
 1. **Admin:** B1 submission form/cohort route + any deadline (upstream form
    still TODO); confirm 3 Jan 2027 PCAO-F batch/registration separately.
-2. **Carlo decide:** Free vs Professional (Claude Pro+) route; Core vs Full
+2. **Mohammed Ibrahim Memon decide:** Free vs Professional (Claude Pro+) route; Core vs Full
    (Semester/Fast-track only if eligible); ChatGPT use or fresh-Claude opinions.
-3. **Carlo setup (Step 00):** clone fork in GitHub Desktop, Claude project or
+3. **Mohammed Ibrahim Memon setup (Step 00):** clone fork in GitHub Desktop, Claude project or
    free-route chats, install work-checker + practice-questions skills + self-tests,
    pass three readiness checks, own NOTES/reflection/hours, commit+tag step-00-done+push.
 4. **Per step 01–27:** run job in Claude on Copperleaf files, own check verdicts

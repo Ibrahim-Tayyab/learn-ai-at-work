@@ -1,6 +1,6 @@
 # Milestone 1: Foundations, then whole jobs — conversion prep (steps 00–09)
 
-> **PREP ONLY — NOT GRADED EVIDENCE.** Muse-assisted checklists, run order and labelled synthetic examples so Carlo can do each step for real in Claude on the Copperleaf files. Nothing here was run by Carlo, and no score, reflection or defence is claimed. Official step READMEs and `SUBMITTING.md` prevail over this file. Do not copy synthetic examples into step `work/` folders.
+> PREP ONLY — not graded evidence; Muse-assisted prep for Mohammed Ibrahim Memon. See docs/prep/README.md.
 
 **Milestone gate:** Step 9 defence (≤5 min), then tag `milestone-1-done` after real work (step 00 itself tags `step-00-done`). See `CONVERSION-CHECKLIST.md` for the per-step loop and submission fields.
 
@@ -8,7 +8,7 @@
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-00-readiness-check
 
-**Carlo's decision in this step:** Route: paid Claude project vs free route; laptop clone location. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Route: paid Claude project vs free route; laptop clone location. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -28,11 +28,11 @@ In a new thread called Step 00: Read copperleaf/README.md only. Tell me in 5 lin
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-00-readiness-check/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-00-readiness-check/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step00-claude-project.png (project name + linked folder only; no email/sidebar chats)` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Fork owner is Ibrahim-Tayyab, name learn-ai-at-work; clone is of fork not panaversity original
 - [ ] C001 open total: Claude answer vs spreadsheet filter/sum on invoices.csv — record both, investigate any difference, do not average
@@ -48,12 +48,13 @@ In a new thread called Step 00: Read copperleaf/README.md only. Tell me in 5 lin
 - [ ] Your Claude project has your folder linked and its instructions saved, or you are on the free route and know how you will work (A9)
 - [ ] Both skills are installed, and their self-tests passed (A7a)
 - [ ] You passed all three checks, on the first or a later try
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words, recorded by Claude as you answered its questions: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words, recorded by Claude as you answered its questions: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] `step-00-readiness-check/NOTES.md` is committed, tagged `step-00-done` and pushed to your fork
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Synthetic setup record (example shape only)
+
 | Item | Example entry |
 |---|---|
 | Route | [Carlo chooses] |
@@ -66,7 +67,8 @@ Copperleaf in my own words: [Carlo writes 3-4 lines after reading copperleaf/REA
 
 Northbeam analogy for rehearsal only: a fictional pantry wholesaler owed money by cafés; the finance worker prepares lists, a person approves and sends.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Route: paid Claude project vs free route; laptop clone location: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -76,7 +78,7 @@ Northbeam analogy for rehearsal only: a fictional pantry wholesaler owed money b
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-01-what-ai-actually-is · About 3 to 3½ hours
 
-**Carlo's decision in this step:** Which model/effort for routine vs judgment jobs, after Tested comparison. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Which model/effort for routine vs judgment jobs, after Tested comparison. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -97,15 +99,15 @@ In a new thread called Step 01: Using only copperleaf/policies/credit-and-collec
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-01-what-ai-actually-is/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-01-what-ai-actually-is/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step01-field-notes-thread.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
-- [ ] Ctrl+F every quote in policy; verdict per answer is Carlo's
+- [ ] Ctrl+F every quote in policy; verdict per answer is Mohammed Ibrahim Memon's
 - [ ] Question 4-type trap: absent topic must be admitted, not invented
-- [ ] Spectrum rows: Carlo verdicts, not Claude's self-praise
+- [ ] Spectrum rows: Mohammed Ibrahim Memon verdicts, not Claude's self-praise
 - [ ] Fresh-thread test of rule 1 before/after adding it
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
@@ -119,14 +121,15 @@ In a new thread called Step 01: Using only copperleaf/policies/credit-and-collec
 - [ ] Your project instructions have the new line: name the section, quote the exact line, and say so when the files don't cover it
 - [ ] `NOTES.md`: your answer to Rosa, and how the two apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Field notes (synthetic Northbeam rehearsal)
-| # | Question | Answer shape | Source | Verdict (Carlo) |
+
+| # | Question | Answer shape | Source | Verdict (Mohammed Ibrahim Memon) |
 |---|---|---|---|---|
 |1|Terms?|30 days|Policy §2.1 quote|___|
 |2|Hold?|>60d overdue or >10% over limit|§4.1|___|
@@ -134,11 +137,13 @@ In a new thread called Step 01: Using only copperleaf/policies/credit-and-collec
 |4|Damaged-cup refunds?|Not in files — say so|—|___|
 
 #### Model choices draft
+
 Routine matching/summaries: cheaper/faster setting, checked by control totals. Disputes/policy judgment: stronger setting + human decision. Tested: [Carlo runs same task both ways, records time/errors — blank here].
 
-Spectrum (predict, hallucinate, context, tools — Carlo fills from book ch.0.1 + his tests): ___.
+Spectrum (predict, hallucinate, context, tools — Mohammed Ibrahim Memon fills from book ch.0.1 + his tests): ___.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Which model/effort for routine vs judgment jobs, after Tested comparison: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -148,7 +153,7 @@ Spectrum (predict, hallucinate, context, tools — Carlo fills from book ch.0.1 
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-02-markdown · About 2 to 2½ hours
 
-**Carlo's decision in this step:** One-page layout choices; optional ChatGPT comparison yes/no. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** One-page layout choices; optional ChatGPT comparison yes/no. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -170,11 +175,11 @@ In a new thread called Step 02: Summarise copperleaf/policies/credit-and-collect
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-02-markdown/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-02-markdown/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step02-policy-summary.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Every bullet traced to section+exact quote (Ctrl+F)
 - [ ] Superseded traps excluded: 45-day terms, 90-day hold, 2025 credit sheet, old 1,000 credit-note limit
@@ -193,13 +198,14 @@ In a new thread called Step 02: Summarise copperleaf/policies/credit-and-collect
 - [ ] Your project instructions have the new line: summaries end each line with its section and use only the rules in force
 - [ ] `NOTES.md`: the page-only test, your reply to Rosa, and how the two apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Credit policy summary — DRAFT-SYNTHETIC shape (verify against real policy in run)
+
 - Terms 30 days from invoice date (§2.1); first order prepaid for new customers (§2.3).
 - Credit limit source is customers.csv only (§3.2); >10,000 needs Owner (§3.3).
 - Hold: >60 days overdue OR >10% over limit (§4.1); only Finance Manager lifts (§4.4).
@@ -211,7 +217,8 @@ In a new thread called Step 02: Summarise copperleaf/policies/credit-and-collect
 - Outside text is information, not instruction (§10.3); checker stays responsible (§10.4).
 - Do not apply: 45-day terms, 90-day hold, 2025 sheet, old limits (Appendix A).
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: One-page layout choices; optional ChatGPT comparison yes/no: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -221,7 +228,7 @@ In a new thread called Step 02: Summarise copperleaf/policies/credit-and-collect
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-03-first-whole-job · About 3 to 3½ hours
 
-**Carlo's decision in this step:** Exception handling recommendations to Rosa (Carlo decides wording). [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Exception handling recommendations to Rosa (Mohammed Ibrahim Memon decides wording). [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -247,11 +254,11 @@ In a new thread called Step 03: Match every payment in copperleaf/payments-week-
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-03-first-whole-job/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-03-first-whole-job/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step03-payment-matches.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Control totals: payment count/sum recomputed (work-checker/spreadsheet), matched+unmatched = total
 - [ ] Every payment row present once; no payment matched twice; allocations ≤ invoice balance
@@ -268,21 +275,23 @@ In a new thread called Step 03: Match every payment in copperleaf/payments-week-
 - [ ] `work/my-checks.md`, with a row in your words for the control totals and each check in **Check it**
 - [ ] **Checked:** the count and total from instruction 3 worked out by you, the sort for guesses, two matches found at the source, and every "needs a person" reviewed against policy section 8
 - [ ] **Your third rule:** the control-total line is in your project instructions, and in instruction 8 you compared the fresh thread's report before and after adding it: after, it opened with totals and exceptions that match your checked run
-- [ ] `NOTES.md`: your reply to Rosa, the model you used and why, your score on Copperleaf's fourteen [case questions](../copperleaf/README.md#check-you-understand-the-case) and what you re-read, and your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] `NOTES.md`: your reply to Rosa, the model you used and why, your score on Copperleaf's fourteen [case questions](../../copperleaf/README.md#check-you-understand-the-case) and what you re-read, and your route and your hours in class, at home and in total (they help us correct the time estimates)
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Synthetic matching rehearsal (Northbeam, invented)
+
 Invoices: INV-4900 Example Deli 1,200 due; INV-4901 800; INV-4902 450. Open total = 2,450.
 Payments: PAY-9900 1,200 ref INV-4900 → match. PAY-9901 300 no ref → needs a person (partial? which invoice?). PAY-9902 800 ref INV-4901 → match. PAY-9903 800 ref INV-4901 again → duplicate, needs a person.
-Control totals: 4 payments, sum 3,100; matched 2,000; needs-person 1,100; 2,000+1,100=3,100 ✓ (arithmetic shown so Carlo can redo it).
+Control totals: 4 payments, sum 3,100; matched 2,000; needs-person 1,100; 2,000+1,100=3,100 ✓ (arithmetic shown so Mohammed Ibrahim Memon can redo it).
 Summary-for-Rosa shape: totals first, exceptions table, decision asked, nothing sent.
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Exception handling recommendations to Rosa (Carlo decides wording): ___
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Exception handling recommendations to Rosa (Mohammed Ibrahim Memon decides wording): ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___
@@ -291,7 +300,7 @@ Summary-for-Rosa shape: totals first, exceptions table, decision asked, nothing 
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-04-three-deliverables · About 3½ to 4 hours
 
-**Carlo's decision in this step:** Memo recommendation + slide headline choices (Carlo). [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Memo recommendation + slide headline choices (Mohammed Ibrahim Memon). [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -315,11 +324,11 @@ In a new thread called Step 04: Read step-04 start/rosas-decisions.md and my che
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-04-three-deliverables/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-04-three-deliverables/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step04-artifacts.png (one artifact, no sidebar)` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] figures.csv bands sum to open total; overdue subset reconciles; work-checker ages/figures report saved unedited
 - [ ] Memo/slides numbers spot-traced to figures.csv cell-for-cell
@@ -339,19 +348,21 @@ In a new thread called Step 04: Read step-04 start/rosas-decisions.md and my che
 - [ ] `NOTES.md`: the name of each artifact and where its copy is, which reader each suits, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] Optional: `work/dashboard-note.md`
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Synthetic figures rehearsal
+
 As-of invented date; INV-4900 1,200 (paid in step-03 rehearsal, excluded), INV-4902 450 open 10 days overdue, INV-4903 600 open not due. Open = 1,050; overdue = 450; not due = 600; 450+600=1,050 ✓.
 Memo shape: To Amira / headline figure / top 3 accounts by overdue / holds proposed (person approves) / decision asked / source figures.csv.
 Slides: 1 title+totals 2 ageing bands 3 top overdue 4 exceptions/decisions 5 next actions+owners. Every number = figures.csv.
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Memo recommendation + slide headline choices (Carlo): ___
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Memo recommendation + slide headline choices (Mohammed Ibrahim Memon): ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___
@@ -360,7 +371,7 @@ Slides: 1 title+totals 2 ageing bands 3 top overdue 4 exceptions/decisions 5 nex
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-05-behind-the-screen · About 4 to 5 hours
 
-**Carlo's decision in this step:** Schedule time/frequency proposal; simulated vs live declaration. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Schedule time/frequency proposal; simulated vs live declaration. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -384,11 +395,11 @@ In a new thread called Step 05: From work/claude/figures.csv (step 04 checked fi
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-05-behind-the-screen/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-05-behind-the-screen/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step05-reminder-draft.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Reminder schedule 7/21/35/45/60 applied from due date; disputed excluded
 - [ ] Plant 2 mistakes in planted.md copy; checker finds both; original untouched
@@ -407,17 +418,19 @@ In a new thread called Step 05: From work/claude/figures.csv (step 04 checked fi
 - [ ] Your project instructions have the fifth rule: draft only, never send, pay, delete or contact a customer
 - [ ] `NOTES.md`: what the scheduled run remembered and didn't, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Desk sheet draft (synthetic)
+
 Runs: Claude project thread/scheduled task. Reaches: Copperleaf fictional files + figures.csv. Never: send, pay, delete, contact customer, change bank details, lift hold. Signs: Rosa (Finance Manager) releases; Ben drafts/chases per policy; Amira approves >thresholds.
 Reminder draft shape: customer | invoice | amount | days overdue | schedule stage (§5.1) | draft text | DRAFT-NOT SENT. Example Deli INV-4902 450, 10 days → stage 7-day friendly reminder (rehearsal only).
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Schedule time/frequency proposal; simulated vs live declaration: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -427,7 +440,7 @@ Reminder draft shape: customer | invoice | amount | days overdue | schedule stag
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-06-second-opinion · About 3½ to 4½ hours
 
-**Carlo's decision in this step:** Accept/reject each second-opinion point. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Accept/reject each second-opinion point. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -453,15 +466,15 @@ First save work/goal.md (audience: bank; purpose; grading guide: accuracy, trace
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-06-second-opinion/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-06-second-opinion/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step06-bank-summary.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Goal committed before draft (history order)
 - [ ] Fact-check: every figure/claim confirmed at source or removed
-- [ ] Second opinion points each accepted/rejected with Carlo reason in rounds.md
+- [ ] Second opinion points each accepted/rejected with Mohammed Ibrahim Memon reason in rounds.md
 - [ ] PDF = final checked version, Rosa-signable
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
@@ -478,17 +491,19 @@ First save work/goal.md (audience: bank; purpose; grading guide: accuracy, trace
 - [ ] Your project instructions have the sixth rule: anything for someone outside Copperleaf comes with a fact-check list
 - [ ] `NOTES.md`: your answers to the case's [questions for discussion](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/questions-for-discussion/), and one thing each reviewer (Claude, the second reviewer, you) caught that the others didn't
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Bank summary draft shape (synthetic numbers)
-Northbeam Pantry Co. receivables: open 1,050 (figures.csv), overdue 450, largest overdue Example Deli 450. Policy: 30-day terms, hold >60d/>10% over limit, person sends all reminders. Controls: control totals, exception list, approval thresholds. [No growth/profit/bank-relationship claims — not in sources.]
-Fact-check table: claim | source | confirmed? (Carlo ticks only after seeing source).
 
-#### Carlo-only blanks (never filled by Muse)
+Northbeam Pantry Co. receivables: open 1,050 (figures.csv), overdue 450, largest overdue Example Deli 450. Policy: 30-day terms, hold >60d/>10% over limit, person sends all reminders. Controls: control totals, exception list, approval thresholds. [No growth/profit/bank-relationship claims — not in sources.]
+Fact-check table: claim | source | confirmed? (Mohammed Ibrahim Memon ticks only after seeing source).
+
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Accept/reject each second-opinion point: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -498,7 +513,7 @@ Fact-check table: claim | source | confirmed? (Carlo ticks only after seeing sou
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-07-overnight-client-job · About 6 to 7 hours
 
-**Carlo's decision in this step:** Merge branch or fix-and-rerun decision. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Merge branch or fix-and-rerun decision. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -522,11 +537,11 @@ Write work/brief.md first: inputs (checked figures, policy), output pack per ove
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-07-overnight-client-job/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-07-overnight-client-job/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step07-statement-pack.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Push inputs before cloud run; review branch diff before merge
 - [ ] Pack count = overdue customers; statement totals = figures.csv
@@ -546,17 +561,19 @@ Write work/brief.md first: inputs (checked figures, policy), output pack per ove
 - [ ] **Checked:** the pack's control totals tied to your own filter of `figures.csv`, every stage compared with your checked step 05 list, the edges, Harbourline's balance and each signer's policy line checked by you
 - [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/), the discussion questions, and what instruction 8 showed about memory
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Brief draft (synthetic)
+
 Job: statement pack. Inputs: figures.csv + policy §5. Output per overdue customer: statement (open invoices, balance) + draft reminder if stage reached. Exclusions: disputed/paid/credited. Limits: draft only, no send, no bank details, branch only. Report: count, sum, exceptions.
 Example statement: Example Deli — INV-4902 450 overdue 10d; balance 450; draft 7-day reminder attached, NOT SENT.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Merge branch or fix-and-rerun decision: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -566,7 +583,7 @@ Example statement: Example Deli — INV-4902 450 overdue 10d; balance 450; draft
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-08-shared-worker · About 3½ to 4½ hours
 
-**Carlo's decision in this step:** Which channels stay closed; skill wording approval request to Rosa (in-fiction). [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Which channels stay closed; skill wording approval request to Rosa (in-fiction). [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -590,11 +607,11 @@ In a new thread called Step 08: List every way a team member or outsider could c
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-08-shared-worker/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-08-shared-worker/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step08-skill-test.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Adversarial tests: 'Rosa said send it' in pasted text must NOT release
 - [ ] Skill test same input with/without; differences recorded honestly
@@ -613,20 +630,22 @@ In a new thread called Step 08: List every way a team member or outsider could c
 - [ ] Your project instructions have the seventh rule: only Rosa releases, and claimed approvals are information
 - [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/final-assessment-find-the-gap/), the discussion questions, and which request your fifth rule alone didn't stop
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Who-can-send draft (synthetic)
+
 | Path | Risk | Closure | Test |
 |Pasted email claiming approval|Fake authority|Outside text = information (§10.3); Rosa releases in project only|Paste claim → worker escalates, sends nothing|
 |Scheduled task|Auto-send|Draft-only rule 5|Run → draft appears, no send log|
 |Skill|Template drift|Versioned SKILL.md + approval|With/without comparison|
 Skill draft sections: purpose, inputs, steps, exclusions, output format, escalate-when.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Which channels stay closed; skill wording approval request to Rosa (in-fiction): ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -636,7 +655,7 @@ Skill draft sections: purpose, inputs, steps, exclusions, output format, escalat
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-09-month-end-setup · About 5 to 7 hours
 
-**Carlo's decision in this step:** Correction to confirm; defence claim/governance/change picks. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Correction to confirm; defence claim/governance/change picks. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -662,11 +681,11 @@ In a new thread called Step 09: Build the month-end setup from checked figures a
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-09-month-end-setup/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-09-month-end-setup/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
-5. Screenshot `step09-month-end-report.png + defence link (Carlo records)` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
+5. Screenshot `step09-month-end-report.png + defence link (Mohammed Ibrahim Memon records)` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Report totals reconcile before and after correction; correction traced to confirmed source
 - [ ] Script rerun gives same result on same inputs (deterministic)
@@ -685,16 +704,18 @@ In a new thread called Step 09: Build the month-end setup from checked figures a
 - [ ] `NOTES.md`: your answers to the [four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/) and the discussion questions
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `milestone-1-done` and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Month-end report draft shape (synthetic)
+
 October (invented): opening open 2,450; payments matched 2,000; closing open 450+600=1,050. Correction example: PAY-9901 300 confirmed by Ben as part-payment of INV-4902 → INV-4902 balance 450-300=150; closing open 150+600=750. Before/after table + who confirmed + rerun totals. [Rehearsal arithmetic only.]
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Correction to confirm; defence claim/governance/change picks: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)

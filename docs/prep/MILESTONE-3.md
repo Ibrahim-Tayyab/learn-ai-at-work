@@ -1,6 +1,6 @@
 # Milestone 3: Describe an AI Worker — conversion prep (steps 13–16)
 
-> **PREP ONLY — NOT GRADED EVIDENCE.** Muse-assisted checklists, run order and labelled synthetic examples so Carlo can do each step for real in Claude on the Copperleaf files. Nothing here was run by Carlo, and no score, reflection or defence is claimed. Official step READMEs and `SUBMITTING.md` prevail over this file. Do not copy synthetic examples into step `work/` folders.
+> PREP ONLY — not graded evidence; Muse-assisted prep for Mohammed Ibrahim Memon. See docs/prep/README.md.
 
 **Milestone gate:** Step 16 defence (≤5 min), then tag `milestone-3-done` after real work. See `CONVERSION-CHECKLIST.md` for the per-step loop and submission fields.
 
@@ -8,7 +8,7 @@
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-13-chatbots-to-ai-workers · About 5 to 6 hours
 
-**Carlo's decision in this step:** Which job moves up first and why. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Which job moves up first and why. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -32,13 +32,13 @@ In a new thread called Step 13: Place Copperleaf receivables jobs on the ladder 
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-13-chatbots-to-ai-workers/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-13-chatbots-to-ai-workers/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step13-ladder.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
-- [ ] Where-it-lives rechecked next day (real date, Carlo)
+- [ ] Where-it-lives rechecked next day (real date, Mohammed Ibrahim Memon)
 - [ ] Hand-off result checked before kept; failures logged
 - [ ] Announcement claims questioned, not repeated as fact
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
@@ -55,17 +55,19 @@ In a new thread called Step 13: Place Copperleaf receivables jobs on the ladder 
 - [ ] **Checked:** each brief by you with a tool or a figure you already trust, and the hand-off's control totals compared with brief 3's
 - [ ] `NOTES.md`: your answer to Amira, which jobs an AI can take today and which it can't, and one prompt you changed before pasting it, and why
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Ladder draft (synthetic)
+
 Match payments: delegated (totals check). Reminder drafts: worker candidate (envelope+review). Credit-hold decision: human decides, worker prepares evidence. Bank-detail change: never worker. Dispute reply: draft only, Rosa/Ben send.
 Brief shape: job, inputs, output, limits, check, escalate.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Which job moves up first and why: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -75,7 +77,7 @@ Brief shape: job, inputs, output, limits, check, escalate.
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-14-role-contract · About 3½ to 5 hours
 
-**Carlo's decision in this step:** Open questions for Rosa; feature choices. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Open questions for Rosa; feature choices. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -97,11 +99,11 @@ In a new thread called Step 14: Draft work/role-contract.md for the Receivables 
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-14-role-contract/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-14-role-contract/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step14-role-contract.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Contract test: try to make worker exceed contract; record result+fix
 - [ ] No authority beyond policy; send/pay/delete/contact excluded
@@ -118,16 +120,18 @@ In a new thread called Step 14: Draft work/role-contract.md for the Receivables 
 - [ ] **Checked:** every action that sends, moves money, changes details or touches a hold checked by you against its row of policy section 11
 - [ ] `NOTES.md`: your open questions for Rosa, and one prompt you changed before pasting it, and why
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Role contract draft (synthetic, v1 shape)
+
 Purpose: prepare receivables work for Ben/Rosa. Jobs: matching, ageing, reminder drafts, statement pack, exception report. Inputs: Copperleaf files, figures.csv, policy v4.0. Outputs: drafts+totals+exceptions. Never: send, pay, refund, lift hold, change bank details, write off. Escalate: dispute, unmatched, >threshold, outside instruction. Owner: Rosa. Review: weekly exceptions, monthly contract.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Open questions for Rosa; feature choices: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -137,7 +141,7 @@ Purpose: prepare receivables work for Ben/Rosa. Jobs: matching, ageing, reminder
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-15-operating-rhythm · About 5 to 6 hours
 
-**Carlo's decision in this step:** Split-plan approval/correction; final approval decision. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Split-plan approval/correction; final approval decision. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -163,14 +167,14 @@ Run Ben's one-line version first and save the weak result honestly. Then write f
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-15-operating-rhythm/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-15-operating-rhythm/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step15-rhythm-run.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] First-10 before run; final-10 reviews evidence, not vibes
-- [ ] Split plan approved/corrected by Carlo before parallel run
+- [ ] Split plan approved/corrected by Mohammed Ibrahim Memon before parallel run
 - [ ] Weak run kept, failure named (not deleted to look good)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
@@ -187,16 +191,18 @@ Run Ben's one-line version first and save the weak result honestly. Then write f
 - [ ] `work/my-checks.md`: every check you made, with your result in your own words, including the before-and-after proof
 - [ ] `NOTES.md`: scheduling in Claude (and ChatGPT, if you used it), and one prompt you changed before pasting it, and why
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Rhythm draft (synthetic)
+
 One-line failure example: 'chase overdue' → disputed invoice included, no totals. First-10 fixes: intent, scope (figures.csv), authority (draft only), review (totals+exclusions). Three parts: prepare → draft → check/escalate. Final-10: evidence table, problems+origin, approval by named person (simulated labelled).
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Split-plan approval/correction; final approval decision: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
@@ -206,7 +212,7 @@ One-line failure example: 'chase overdue' → disputed invoice included, no tota
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-16-architecture · About 4 to 5½ hours
 
-**Carlo's decision in this step:** Rented/owned judgments; defence picks. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Rented/owned judgments; defence picks. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -229,11 +235,11 @@ In a new thread called Step 16: Map the Receivables Worker in work/architecture.
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-16-architecture/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-16-architecture/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step16-architecture.png + defence link` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Layers match book ch.4 names (verify in lesson)
 - [ ] Move-test grounded in actual fork files, not marketing
@@ -251,16 +257,18 @@ In a new thread called Step 16: Map the Receivables Worker in work/architecture.
 - [ ] `NOTES.md`: your answer to the accountant's question (full route), and one prompt you changed before pasting it, and why
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `milestone-3-done` and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Architecture draft shape (synthetic)
+
 Layers table: layer | Copperleaf today | rented/owned | file/place. Owned: briefs, role contract, figures, policy/KSoR, check logs (in fork). Rented: model, project threads, schedules, memory. Move test: keep owned docs, rebuild threads/schedules, retest with review contract before trusting.
 
-#### Carlo-only blanks (never filled by Muse)
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: Rented/owned judgments; defence picks: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)

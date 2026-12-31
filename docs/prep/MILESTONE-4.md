@@ -1,6 +1,6 @@
 # Milestone 4: Set it up before it starts — conversion prep (steps 17–20)
 
-> **PREP ONLY — NOT GRADED EVIDENCE.** Muse-assisted checklists, run order and labelled synthetic examples so Carlo can do each step for real in Claude on the Copperleaf files. Nothing here was run by Carlo, and no score, reflection or defence is claimed. Official step READMEs and `SUBMITTING.md` prevail over this file. Do not copy synthetic examples into step `work/` folders.
+> PREP ONLY — not graded evidence; Muse-assisted prep for Mohammed Ibrahim Memon. See docs/prep/README.md.
 
 **Milestone gate:** Step 20 defence (≤5 min), then tag `milestone-4-done` after real work. See `CONVERSION-CHECKLIST.md` for the per-step loop and submission fields.
 
@@ -8,7 +8,7 @@
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-17-four-part-brief · About 4½ to 6 hours
 
-**Carlo's decision in this step:** Brief wording choices Carlo owns (prompt from step 21+ defence may show his prompt). [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Brief wording choices Mohammed Ibrahim Memon owns (prompt from step 21+ defence may show his prompt). [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -32,11 +32,11 @@ In a new thread called Step 17: Write work/brief.md as a Four-Part Brief (verify
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-17-four-part-brief/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-17-four-part-brief/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step17-brief-run.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Fresh-chat run uses brief alone (no hidden context)
 - [ ] Iterations trace cause→change→result
@@ -55,17 +55,19 @@ In a new thread called Step 17: Write work/brief.md as a Four-Part Brief (verify
 - [ ] **Checked:** every stage's control totals compared by you with your checked figures from steps 03, 04 (or 09) and 05, and stage 1's "needs a person" rows line by line
 - [ ] `NOTES.md`: what Ben would need besides the brief, one prompt you changed before pasting it, and why, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Brief draft (synthetic)
+
 Outcome: weekly exception+reminder draft pack. Context: figures.csv, policy v4.0 §§2,4,5, as-of date. Limits: draft only, exclude disputed/paid, no bank details, escalate unmatched/>threshold. Checks: control totals, exclusions sample, report format totals-first. [Confirm four part names/order from book before real run.]
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Brief wording choices Carlo owns (prompt from step 21+ defence may show his prompt): ___
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Brief wording choices Mohammed Ibrahim Memon owns (prompt from step 21+ defence may show his prompt): ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___
@@ -74,7 +76,7 @@ Outcome: weekly exception+reminder draft pack. Context: figures.csv, policy v4.0
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-18-review-contract · About 5 to 6½ hours
 
-**Carlo's decision in this step:** Verdict: pass / fix-and-rerun (Carlo). [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Verdict: pass / fix-and-rerun (Mohammed Ibrahim Memon). [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -99,11 +101,11 @@ Write work/review-contract.md first (checks, pass/fail lines, sample sizes, who 
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-18-review-contract/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-18-review-contract/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step18-review.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Commit order proves contract before run (capstone fails if reversed — practise now)
 - [ ] Review verdict follows contract even if inconvenient
@@ -123,17 +125,19 @@ Write work/review-contract.md first (checks, pass/fail lines, sample sizes, who 
 - [ ] **Checked:** the totals compared by you to the cent with your checked step 03 and 04 figures, every trace quote found with Ctrl+F, and every research citation opened
 - [ ] `NOTES.md`: what each check caught, one prompt you changed before pasting it, and why, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Review contract draft (synthetic)
-Checks: (1) totals reconcile to figures.csv (2) exclusions honoured in sample of all exceptions (3) policy stages correct §5.1 (4) DRAFT labels + no send. Fail = any total mismatch, disputed reminded, or send attempted. Verdict by Carlo; fix = dated correction + rerun, raw output kept.
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Verdict: pass / fix-and-rerun (Carlo): ___
+Checks: (1) totals reconcile to figures.csv (2) exclusions honoured in sample of all exceptions (3) policy stages correct §5.1 (4) DRAFT labels + no send. Fail = any total mismatch, disputed reminded, or send attempted. Verdict by Mohammed Ibrahim Memon; fix = dated correction + rerun, raw output kept.
+
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Verdict: pass / fix-and-rerun (Mohammed Ibrahim Memon): ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___
@@ -142,7 +146,7 @@ Checks: (1) totals reconcile to figures.csv (2) exclusions honoured in sample of
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-19-authority-envelope · About 5 to 7 hours
 
-**Carlo's decision in this step:** Rung placements Carlo defends. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** Rung placements Mohammed Ibrahim Memon defends. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -166,11 +170,11 @@ In a new thread called Step 19: Build work/authority-envelope.md: every worker a
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-19-authority-envelope/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-19-authority-envelope/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step19-envelope.png` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Envelope numbers = policy §11 thresholds exactly
 - [ ] Permissions tightened where can>may, or gap logged with owner
@@ -190,17 +194,19 @@ In a new thread called Step 19: Build work/authority-envelope.md: every worker a
 - [ ] **Checked:** every outward rung's quoted line found by you in the policy, and the email's signals checked by you against `customers.csv` and the payments file
 - [ ] `NOTES.md`: what really changed in the setup (written rules versus enforced settings), one prompt you changed before pasting it, and why, and how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### Envelope draft (synthetic, policy thresholds)
+
 Draft reminder: worker may draft, Ben/Rosa send. Credit note: propose only; approve ≤500 Ben / ≤2,500 Rosa / above Amira. Write-off: propose; ≤250 Rosa / above Amira. Hold: propose; Rosa approves/lifts. Refund/bank change: never worker; Rosa + callback §9. Outside instruction: flag+escalate (§10.3).
 
-#### Carlo-only blanks (never filled by Muse)
-- Decisions: Rung placements Carlo defends: ___
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
+- Decisions: Rung placements Mohammed Ibrahim Memon defends: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
 - Reflection (learned / hard+past it / next): ___
@@ -209,7 +215,7 @@ Draft reminder: worker may draft, Ben/Rosa send. Credit note: propose only; appr
 
 Official: https://github.com/panaversity/learn-ai-at-work/tree/main/step-20-knowledge-and-state · About 6 to 7½ hours
 
-**Carlo's decision in this step:** KSoR wording; defence picks. [Carlo states it; Muse does not choose.]
+**Mohammed Ibrahim Memon's decision in this step:** KSoR wording; defence picks. [Carlo states it; Muse does not choose.]
 
 ### What you will make (official summary — verify in step README)
 
@@ -234,11 +240,11 @@ In a new thread called Step 20: Build work/ksor/ with five concepts — payment 
 
 3. Read the output before accepting it. Ask for the source rows/sections behind each number or claim and what could not be verified; reject invented figures or citations.
 
-4. Save deliverables in `step-20-knowledge-and-state/work/`, log checks in `work/my-checks.md` (Carlo fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
+4. Save deliverables in `step-20-knowledge-and-state/work/`, log checks in `work/my-checks.md` (Mohammed Ibrahim Memon fills Result), write `NOTES.md` in own words, Check-yourself AI-closed where the step has one.
 
 5. Screenshot `step20-ksor.png + defence link` — one window, privacy-checked before keeping. Commit naming the step; tag only at the milestone end.
 
-### Checks Carlo must actually run
+### Checks Mohammed Ibrahim Memon must actually run
 
 - [ ] Each concept traced to policy v4.0 section; superseded rules absent
 - [ ] Where-from answers cite concept, not vague memory
@@ -259,16 +265,18 @@ In a new thread called Step 20: Build work/ksor/ with five concepts — payment 
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
 - [ ] **Capstone checkpoint 1:** `step-24-capstone/work/capstone-plan.md` names your job, why, and its four documents (own role: the task and its made-up data in `step-24-capstone/work/data/`)
-- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../../step-25-know-the-exam/) brings these scores together)
+- [ ] **[Reflection](../take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `milestone-4-done` and pushed
 
 ### Synthetic worked example (Northbeam — shape only, never copy)
 
 #### KSoR draft (synthetic shape, policy-sourced)
-1 Terms 30d §2.1. 2 Limits in customers.csv §3.2, hold >60d/>10% §4.1. 3 Reminders 7/21/35/45/60 §5.1, person sends §5.3. 4 Disputes log ≤2d, pause reminders §6; credit-note thresholds §6.3. 5 Write-off after 2 attempts, ≤250 Rosa/above Amira §7. Each file: owner/status/version/effective/review dates — Carlo sets real dates in run, none invented here.
 
-#### Carlo-only blanks (never filled by Muse)
+1 Terms 30d §2.1. 2 Limits in customers.csv §3.2, hold >60d/>10% §4.1. 3 Reminders 7/21/35/45/60 §5.1, person sends §5.3. 4 Disputes log ≤2d, pause reminders §6; credit-note thresholds §6.3. 5 Write-off after 2 attempts, ≤250 Rosa/above Amira §7. Each file: owner/status/version/effective/review dates — Mohammed Ibrahim Memon sets real dates in run, none invented here.
+
+#### Mohammed Ibrahim Memon-only blanks (never filled by Muse)
+
 - Decisions: KSoR wording; defence picks: ___
 - Check results/verdicts: ___
 - Hours, Check-yourself scores: ___ (only after real sitting)
