@@ -19,3 +19,10 @@
 Project context (draft): official Copperleaf workflow context (draft); defence examples strictly focused on the official Copperleaf workflow. Manual Claude UI reruns pending, appended later — this step is not claimed completed.
 Synthetic prototype evidence (labeled synthetic): `evidence-synthetic-01-unit-tests.png`, `evidence-synthetic-02-cli-matching.png` in this folder; originals in `../docs/prep/evidence-synthetic/`.
 Capstone draft price range: PKR 75,000-150,000 (draft, pending final confirmation). Exam mock/scores/hours: pending. Full status: `../docs/prep/REMAINING-STATUS-DRAFT.md`.
+
+## Step 02 Claude run evidence — agent-run, 1 Jan 2027
+
+- Chat: https://claude.ai/chat/c93b81d1-7f18-3a5f-91a5-898b1567136f
+- Evidence images: [`evidence/step02-claude-run-1.png`](evidence/step02-claude-run-1.png), [`evidence/step02-claude-run-2.png`](evidence/step02-claude-run-2.png), [`evidence/step02-claude-run-3.png`](evidence/step02-claude-run-3.png), [`evidence/step02-claude-run-4.png`](evidence/step02-claude-run-4.png)
+- Evidence README: [`evidence/README.md`](evidence/README.md)
+- Agent-run on Mohammed Ibrahim Memon approved Claude profile, official Copperleaf context; personal verdict and reflection in own words still pending.
