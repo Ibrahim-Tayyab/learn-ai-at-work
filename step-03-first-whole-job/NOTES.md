@@ -19,3 +19,7 @@
 Project context (draft): Stockroom workflow context (draft); defence examples strictly focused on the Stockroom workflow. Manual Claude UI reruns pending, appended later — this step is not claimed completed.
 Synthetic prototype evidence (labeled synthetic): `evidence-synthetic-01-unit-tests.png`, `evidence-synthetic-02-cli-matching.png` in this folder; originals in `../docs/prep/evidence-synthetic/`.
 Capstone draft price range: PKR 75,000-150,000 (draft, pending final confirmation). Exam mock/scores/hours: pending. Full status: `../docs/prep/REMAINING-STATUS-DRAFT.md`.
+
+## Step 03 Claude run evidence (agent-run, approved 1 Jan 2027)
+- Chat: https://claude.ai/chat/8dbe385f-4331-3a68-adaa-1a1365614444
+- Evidence images: [`evidence/`](evidence/README.md) — 3 PNG pages converted from PDF, verified readable.
