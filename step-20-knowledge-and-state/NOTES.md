@@ -18,3 +18,8 @@
 - Real run of this step himself (job/file/output) and screenshots/evidence links
 - Reflection edited into his own words; real hours/date and check-yourself score
 - Own-voice defence recording (current video is a labelled placeholder, not his voice)
+
+## Q1-Q6 approved context — DRAFT / PENDING (1 Jan 2027)
+Project context (draft): H&H Emporium daily marketing/content automation; Sofint Solutions agency workflows as stated by Mohammed Ibrahim Memon 1 Jan (draft context); Freelancer.com operations for defence examples. Manual Claude UI reruns pending, appended later — this step is not claimed completed.
+Synthetic prototype evidence (labeled synthetic): `evidence-synthetic-01-unit-tests.png`, `evidence-synthetic-02-cli-matching.png` in this folder; originals in `../docs/prep/evidence-synthetic/`.
+Capstone draft price range: PKR 75,000-150,000 (draft, pending final confirmation). Exam mock/scores/hours: pending. Full status: `../docs/prep/REMAINING-STATUS-DRAFT.md`.
