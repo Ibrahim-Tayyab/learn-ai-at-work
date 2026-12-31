@@ -16,7 +16,7 @@
 
 ## Script draft (rewrite in your own words)
 
-"Assalamu alaikum, I am Mohammed Ibrahim Memon. This is my Step 16 defence on architecture six layers, rented vs owned, move test. [CARLO: show deliverable, name files.] The job was [CARLO: real job]. I set it up by [CARLO: your decisions]. To check it, I [CARLO: real check + real result — show source row/quote/total on screen]. One thing that went wrong or could have gone wrong was [CARLO: real example], and I caught it by [CARLO: method]. The worker only drafts; it may never [CARLO: limits]; [Ben/Rosa/Amira as applicable] signs. [CARLO: simulated vs live, honestly.] If the data changed tomorrow, I would recheck [CARLO: list] and keep [CARLO: method]. Thank you."
+"Assalamu alaikum, I am Mohammed Ibrahim Memon. This is my Step 16 defence on architecture six layers, rented vs owned, move test. [CARLO: show deliverable, name files.] The job was [CARLO: real job]. I set it up by [DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] Copperleaf receivables job; drafts only, a person signs; held payments to a person; simulated work labelled simulated.. To check it, I [CARLO: real check + real result — show source row/quote/total on screen]. One thing that went wrong or could have gone wrong was [CARLO: real example], and I caught it by [CARLO: method]. The worker only drafts; it may never [CARLO: limits]; [Ben/Rosa/Amira as applicable] signs. [DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] Simulated/prep unless real-run evidence is attached; label it honestly either way. If the data changed tomorrow, I would recheck [CARLO: list] and keep [CARLO: method]. Thank you."
 
 ## Recording checklist
 

@@ -106,3 +106,4 @@ No `[CARLO: ...]` prompt asks for a score or hours. Those live as fill-in blanks
 ---
 
 Group counts sum: 120 + 89 + 40 + 36 + 32 + 27 + 18 + 5 + 0 = **367**. Reply per group with yes/edit; approved defaults still enter reflections/scripts only in Mohammed Ibrahim Memon's own words after the real step, with labels removed only then.
+> **Update 1 Jan 2027:** Groups 1-7 approved as draft approach. 150 reflection/decision prompts in docs/prep draft files now carry `[DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final]` draft text. Remaining `[CARLO:]` prompts (217 excl. this file, incl. 89 banner mentions) are NEEDS CARLO: real examples, screenshots/evidence, links/methods, capstone price, exam batch/scores, hours. DRAFT/PLACEHOLDER labels retained; official step folders untouched.

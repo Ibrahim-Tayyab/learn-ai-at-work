@@ -5,11 +5,11 @@
 ## Draft to approve/edit (replace bracketed parts with real experience)
 
 This step was about contract committed before run, review against it unchanged. The main idea I am taking from it is that pre-committed pass/fail lines stop me moving goalposts after seeing results.
-[CARLO: in 2–3 sentences, what you actually ran in Claude, on which Copperleaf files, and what came out.]
-[CARLO: the check you personally did — number redone/traced, quote found, or comparison made — and its real result.]
-[CARLO: one thing the AI got wrong, nearly got wrong, or that surprised you, and how you caught it. If nothing, say what you tested to be sure.]
-[CARLO: one decision that was yours (not the AI's) and why you chose it.]
-Next time I would [CARLO: one concrete change]. This connects to the next step because [CARLO: link].
+[DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] I ran [job] on [Copperleaf file]; it produced [output]. (Fill only after the real run.)
+[DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] I checked [number/quote] against [source] and got [real result].
+[DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] The risky point was [superseded rule / held payment / draft-only boundary]; I caught/tested it by [check].
+[DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] The worker drafts only and a person signs; held or uncertain payments go to a person, never auto-applied, so nothing leaves unchecked.
+Next time I would [DRAFT APPROVED FOR REVIEW Jan1 — edit in own words before final] tighten the brief and check before the next step, then rerun the same check.. This connects to the next step because [CARLO: link].
 
 ## Mohammed Ibrahim Memon fill-in (real values only)
 
