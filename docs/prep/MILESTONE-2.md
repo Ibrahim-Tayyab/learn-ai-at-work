@@ -41,7 +41,7 @@ In a new thread called Step 10: Take one Copperleaf Monday job (overdue reminder
 - [ ] Three-ways authority increases only with checks/governance named
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -105,7 +105,7 @@ Write and commit work/4d-plan.md first (Delegation, Description, Discernment, Di
 - [ ] Description test: fresh reader could rerun from description alone?
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -175,7 +175,7 @@ In a new thread called Step 12: Draft a decision note on the largest overdue acc
 - [ ] Deep-checked step for M2: extra care, all files complete
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 

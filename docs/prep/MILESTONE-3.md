@@ -43,7 +43,7 @@ In a new thread called Step 13: Place Copperleaf receivables jobs on the ladder 
 - [ ] Announcement claims questioned, not repeated as fact
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -110,7 +110,7 @@ In a new thread called Step 14: Draft work/role-contract.md for the Receivables 
 - [ ] Open questions genuine, not rhetorical
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -178,7 +178,7 @@ Run Ben's one-line version first and save the weak result honestly. Then write f
 - [ ] Weak run kept, failure named (not deleted to look good)
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -246,7 +246,7 @@ In a new thread called Step 16: Map the Receivables Worker in work/architecture.
 - [ ] Defence rehearsal in folder; privacy checklist
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 

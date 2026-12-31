@@ -47,7 +47,7 @@ In a new thread called Step 21: Write delegation-map.md for weekly receivables (
 - [ ] Inbox file payments-2026-11-03.csv created exactly as step text gives
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -119,7 +119,7 @@ In a new thread called Step 22: Draft governance-record.md: each AI use rated, d
 - [ ] Bank policy one page, no invented certifications
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -186,11 +186,11 @@ Read step-23 failed-run/ (do not change it). In a new thread called Step 23: Dia
 
 - [ ] Diagnosis evidence quoted from record; two key sums redone by hand
 - [ ] One fix only, rerun compared; workflow change prevents recurrence
-- [ ] Transfer inputs invented from scratch, no real Stockroom data
+- [ ] Transfer inputs invented from scratch, no real Copperleaf data
 - [ ] Defence rehearsal incl. Mohammed Ibrahim Memon's own prompt
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 

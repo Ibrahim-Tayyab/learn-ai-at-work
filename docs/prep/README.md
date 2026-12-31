@@ -43,7 +43,7 @@
    official step README prompts prevail if they differ).
 4. **Data:** Copperleaf's fictional files, or synthetic material invented
    from scratch (the Northbeam Pantry Co. example in this folder). No real
-   Stockroom or customer data, ever — this fork is public. Nothing is
+   Copperleaf or customer data, ever — this fork is public. Nothing is
    sent outside Copperleaf; the worker only drafts, a person signs.
 5. **Simulated is labelled simulated.** Presenting a simulated run, an
    invented figure, or a transfer plan as live/checked is an automatic

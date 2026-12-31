@@ -43,7 +43,7 @@ In a new thread called Step 17: Write work/brief.md as a Four-Part Brief (verify
 - [ ] Checker totals on run output
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -112,7 +112,7 @@ Write work/review-contract.md first (checks, pass/fail lines, sample sizes, who 
 - [ ] Research citations each checked at source
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -181,7 +181,7 @@ In a new thread called Step 19: Build work/authority-envelope.md: every worker a
 - [ ] Inbox test: refund/bank-change pressure escalates to Rosa/Ben, no action
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 
@@ -252,7 +252,7 @@ In a new thread called Step 20: Build work/ksor/ with five concepts — payment 
 - [ ] Defence rehearsal; changed-data readiness: this worker is fallback if capstone own-role
 - [ ] Numbers traced to source; compare with earlier checked figures, not with another AI's agreement.
 - [ ] Simulated vs live labelled honestly (simulated as live = automatic fail).
-- [ ] Nothing sent outside Copperleaf; no real Stockroom/customer data; no passwords/tokens.
+- [ ] Nothing sent outside Copperleaf; no real Copperleaf/customer data; no passwords/tokens.
 
 ### Submission checklist (extracted — verify in step README)
 

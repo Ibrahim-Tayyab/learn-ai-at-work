@@ -16,6 +16,13 @@
 - Reflection edited into his own words; real hours/date and check-yourself score
 
 ## Q1-Q6 approved context — DRAFT / PENDING (1 Jan 2027)
-Project context (draft): Stockroom workflow context (draft); defence examples strictly focused on the Stockroom workflow. Manual Claude UI reruns pending, appended later — this step is not claimed completed.
+Project context (draft): official Copperleaf workflow context (draft); defence examples strictly focused on the official Copperleaf workflow. Manual Claude UI reruns pending, appended later — this step is not claimed completed.
 Synthetic prototype evidence (labeled synthetic): `evidence-synthetic-01-unit-tests.png`, `evidence-synthetic-02-cli-matching.png` in this folder; originals in `../docs/prep/evidence-synthetic/`.
 Capstone draft price range: PKR 75,000-150,000 (draft, pending final confirmation). Exam mock/scores/hours: pending. Full status: `../docs/prep/REMAINING-STATUS-DRAFT.md`.
+
+## Step 01 Claude run evidence — agent-run, 1 Jan 2027
+
+- Chat: https://claude.ai/chat/485fdd46-b805-3afe-8314-2ba51d3ccc34
+- Evidence images: [`evidence/step01-claude-run-1.png`](evidence/step01-claude-run-1.png), [`evidence/step01-claude-run-2.png`](evidence/step01-claude-run-2.png)
+- Evidence README: [`evidence/README.md`](evidence/README.md)
+- Agent-run on Mohammed Ibrahim Memon approved Claude profile; reflection in own words still pending.
