@@ -128,6 +128,7 @@ into the official step folder. Until that happens the label stays.
 | `DEFENCE-REHEARSAL-OUTLINES.md` | Rehearsal outlines for steps 9/16/20/23/24 — timing, privacy, board questions, blanks. Not scripts |
 | `EXAM-AND-CHANGED-DATA.md` | Steps 25–27 plan aligned to the 3 Jan 2027 PCAO-F exam, plus the changed-data check plan |
 | `CARLO-INPUTS.md` | Everything only Mohammed Ibrahim Memon (or admin) can supply, in order |
+| `CARLO-PROMPTS-GROUPED-DRAFT.md` | All 367 bracket prompts in this folder grouped into one short yes/edit approval list with draft defaults — DRAFT FOR REVIEW, prompts/labels retained |
 | `defence-scripts/` | Timed 1-minute and 2-minute defence script drafts for steps 09/16/20/23/24 — rehearsal only, own voice |
 | `drafts-complete/` | Reflection, Check-yourself study, defence and milestone-packet drafts for steps 00-27, all DRAFT-labelled |
 | `b1-verified/defence-placeholder/` | PLACEHOLDER generic-voice defence media and index — not Mohammed Ibrahim Memon's voice, path kept for external links |

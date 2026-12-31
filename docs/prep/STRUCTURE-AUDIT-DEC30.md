@@ -1,5 +1,7 @@
 # B1 structure audit — 30 Dec 2026
 
+> **PREP ONLY — NOT GRADED EVIDENCE.** Audit record kept as written; see `docs/prep/README.md` for what the labels in this folder mean.
+
 ## Verdict: already fine, no wipe/replace happened
 
 Mohammed Ibrahim Memon fork `Ibrahim-Tayyab/learn-ai-at-work` is a true fork of
