@@ -1,0 +1,5 @@
+> **DRAFT FOR CARLO REVIEW — agent-run Jan 1, 2027.** Not Carlo's own words, not submitted, not pushed. Carlo must review, correct and approve before any use. Scores / hours / mock results: **PENDING** (Carlo-only, AI-closed). Voice defence and 48-hour changed-data check: **Carlo-only** where a step requires them.
+
+# Copperleaf AI policy — for the bank (draft for Amira, one page)
+Copperleaf uses AI only to prepare drafts, lists and recommendations for its finance team. Named staff approve and send everything that leaves the company. Customer bank details are never entered into AI tools; contact details are removed before analysis unless the tool is owner-approved. AI output is checked against source records by the person using it, who remains responsible. Credit, hold, refund and write-off decisions follow our credit policy approval bands and are made by people. [Amira to approve wording/date.]
+Fact-check list (Carlo finds each line in governance record/policy): draft-only (1.2); human sends (5.3); bank details (10.2); checker responsible (10.4); approval bands (§11). PENDING Carlo.

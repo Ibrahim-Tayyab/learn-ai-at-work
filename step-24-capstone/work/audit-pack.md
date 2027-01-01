@@ -1,0 +1,4 @@
+> **DRAFT FOR CARLO REVIEW — agent-run Jan 1, 2027.** Not Carlo's own words, not submitted, not pushed. Carlo must review, correct and approve before any use. Scores / hours / mock results: **PENDING** (Carlo-only, AI-closed). Voice defence and 48-hour changed-data check: **Carlo-only** where a step requires them.
+
+# Audit pack for Amira (draft, one page)
+Job: prove the 2 Nov weekly receivables pack from brief to checked result. Chain: `capstone-plan.md` → `brief.md` → `ksor-five-concepts.md` → `authority-envelope.md` → `review-contract.md` (before run) → `runs-claude-draft.md` → `review.md` → `my-checks.md` → `self-assessment.md`. Headline: 36,878.25 open; Harbourline hold proposed; 12 reminders drafted, none sent; 7 payments awaiting Ben. Portability: same Markdown files should run on another vendor; differences expected in memory/connectors/scheduling, not rules — Carlo test/transfer plan PENDING, marked planned-not-tested until done.

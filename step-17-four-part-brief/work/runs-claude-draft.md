@@ -1,0 +1,7 @@
+> **DRAFT FOR CARLO REVIEW — agent-run Jan 1, 2027.** Not Carlo's own words, not submitted, not pushed. Carlo must review, correct and approve before any use. Scores / hours / mock results: **PENDING** (Carlo-only, AI-closed). Voice defence and 48-hour changed-data check: **Carlo-only** where a step requires them.
+
+# Step 17 — Staged run output (agent draft, not Carlo's Claude run)
+Carlo's real staged + fresh-chat runs: **PENDING** (save checker reports unedited beside his review).
+Agent-recomputed stage results for comparison: Checked figures (step-05 `start/figures.csv`, as of Mon 2 Nov 2026): 40 open invoices, total open **36,878.25** — not yet due 24 / 18,028.55; 1–30 days 11 / 12,441.91; 31–60 days 3 / 3,908.97; 61–90 days 1 / 1,414.76; disputed 1 / 1,084.06 (INV-4199, Brickyard Bistro).
+Needs-a-person payments (week 44): PAY-9040 (152.91, ref INV-4122 already Paid — duplicate?); PAY-9035 (50.49 part-payment of INV-4247, 50.50 left open); PAY-9041 (640.00 KESTREL EVENTS LTD, ref KESTREL 2211 — no matching customer/invoice); PAY-9036 (401.05 vs INV-4242 281.05 — 120.00 overpayment, unallocated per 8.1); PAY-9037 (495.46, OCT STATEMENT — equals INV-4220 but reference is not an invoice number: propose, do not apply); PAY-9038 (2,838.61 = INV-4197 1,395.69 + INV-4256 1,442.92, remittance email supports split — Ben confirms); PAY-9042 (212.40, ref INV-9999 does not exist).
+All other 35 payments match reference + open amount exactly (agent check).
