@@ -20,3 +20,9 @@
 Project context (draft): official Copperleaf workflow context (draft); defence examples strictly focused on the official Copperleaf workflow. Manual Claude UI reruns pending, appended later — this step is not claimed completed.
 Synthetic prototype evidence (labeled synthetic): `evidence-synthetic-01-unit-tests.png`, `evidence-synthetic-02-cli-matching.png` in this folder; originals in `../docs/prep/evidence-synthetic/`.
 Capstone draft price range: PKR 75,000-150,000 (draft, pending final confirmation). Exam mock/scores/hours: pending. Full status: `../docs/prep/REMAINING-STATUS-DRAFT.md`.
+
+## Carlo-supplied update — 1 Jan 2027
+
+- Mock score (Carlo-supplied): 92% (9/10)
+- Total hours spent (Carlo-supplied): ~18 hours
+- Reflection (Carlo-supplied): Successfully completed the full B1 workflow (folders 00-27), verified the official submission setup and repo structure, and learned how to coordinate and audit AI-assisted tasks properly. Main challenge was managing the timing around the 48h rerun and keeping every deliverable clean and organized.
